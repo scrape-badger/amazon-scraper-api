@@ -807,6 +807,10 @@ There is also a [CLI](https://docs.scrapebadger.com/cli/overview?utm_source=gith
 
 - [eBay Scraper API](https://github.com/scrape-badger/ebay-scraper): Active and sold listings, item details, reviews and sellers on 18 marketplaces
 - [Walmart Scraper API](https://github.com/scrape-badger/walmart-scraper): Search, product pages, prices, reviews, sellers, deals and stores on walmart.com
+- [Target Scraper API](https://github.com/scrape-badger/target-scraper): Search, products, prices, reviews, Q&A, store stock and stores on target.com
+- [Best Buy Scraper API](https://github.com/scrape-badger/best-buy-scraper): Search, products, specs, prices, reviews, Q&A, deals and pickup on bestbuy.com
+- [AliExpress Scraper API](https://github.com/scrape-badger/aliexpress-scraper): Search, products, SKU prices, reviews, stores and categories
+- [E-commerce Scraper API](https://github.com/scrape-badger/ecommerce-scraper-api): Every marketplace we cover, with one example repo per marketplace
 
 ## Learn more
 
