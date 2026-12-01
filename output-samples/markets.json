@@ -1,0 +1,164 @@
+{
+  "markets": [
+    {
+      "code": "US",
+      "domain": "com",
+      "country": "US",
+      "currency": "USD",
+      "locale": "en-US",
+      "name": "United States"
+    },
+    {
+      "code": "UK",
+      "domain": "co.uk",
+      "country": "GB",
+      "currency": "GBP",
+      "locale": "en-GB",
+      "name": "United Kingdom"
+    },
+    {
+      "code": "DE",
+      "domain": "de",
+      "country": "DE",
+      "currency": "EUR",
+      "locale": "de-DE",
+      "name": "Germany"
+    },
+    {
+      "code": "FR",
+      "domain": "fr",
+      "country": "FR",
+      "currency": "EUR",
+      "locale": "fr-FR",
+      "name": "France"
+    },
+    {
+      "code": "IT",
+      "domain": "it",
+      "country": "IT",
+      "currency": "EUR",
+      "locale": "it-IT",
+      "name": "Italy"
+    },
+    {
+      "code": "ES",
+      "domain": "es",
+      "country": "ES",
+      "currency": "EUR",
+      "locale": "es-ES",
+      "name": "Spain"
+    },
+    {
+      "code": "NL",
+      "domain": "nl",
+      "country": "NL",
+      "currency": "EUR",
+      "locale": "nl-NL",
+      "name": "Netherlands"
+    },
+    {
+      "code": "SE",
+      "domain": "se",
+      "country": "SE",
+      "currency": "SEK",
+      "locale": "sv-SE",
+      "name": "Sweden"
+    },
+    {
+      "code": "PL",
+      "domain": "pl",
+      "country": "PL",
+      "currency": "PLN",
+      "locale": "pl-PL",
+      "name": "Poland"
+    },
+    {
+      "code": "CA",
+      "domain": "ca",
+      "country": "CA",
+      "currency": "CAD",
+      "locale": "en-CA",
+      "name": "Canada"
+    },
+    {
+      "code": "MX",
+      "domain": "com.mx",
+      "country": "MX",
+      "currency": "MXN",
+      "locale": "es-MX",
+      "name": "Mexico"
+    },
+    {
+      "code": "BR",
+      "domain": "com.br",
+      "country": "BR",
+      "currency": "BRL",
+      "locale": "pt-BR",
+      "name": "Brazil"
+    },
+    {
+      "code": "JP",
+      "domain": "co.jp",
+      "country": "JP",
+      "currency": "JPY",
+      "locale": "ja-JP",
+      "name": "Japan"
+    },
+    {
+      "code": "IN",
+      "domain": "in",
+      "country": "IN",
+      "currency": "INR",
+      "locale": "en-IN",
+      "name": "India"
+    },
+    {
+      "code": "AU",
+      "domain": "com.au",
+      "country": "AU",
+      "currency": "AUD",
+      "locale": "en-AU",
+      "name": "Australia"
+    },
+    {
+      "code": "SG",
+      "domain": "sg",
+      "country": "SG",
+      "currency": "SGD",
+      "locale": "en-SG",
+      "name": "Singapore"
+    },
+    {
+      "code": "AE",
+      "domain": "ae",
+      "country": "AE",
+      "currency": "AED",
+      "locale": "en-AE",
+      "name": "United Arab Emirates"
+    },
+    {
+      "code": "SA",
+      "domain": "sa",
+      "country": "SA",
+      "currency": "SAR",
+      "locale": "en-SA",
+      "name": "Saudi Arabia"
+    },
+    {
+      "code": "TR",
+      "domain": "com.tr",
+      "country": "TR",
+      "currency": "TRY",
+      "locale": "tr-TR",
+      "name": "Turkey"
+    },
+    {
+      "code": "EG",
+      "domain": "eg",
+      "country": "EG",
+      "currency": "EGP",
+      "locale": "ar-EG",
+      "name": "Egypt"
+    }
+  ]
+}

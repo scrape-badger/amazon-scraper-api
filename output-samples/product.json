@@ -1,0 +1,105 @@
+{
+  "domain": "com",
+  "product": {
+    "asin": "B0CHWRXH8B",
+    "parent_asin": "B0D3BHYMNV",
+    "title": "Apple AirPods Pro (2nd Generation) Wireless Ear Buds with USB-C Charging, Up to 2X More Active Noise Cancelling Bluetooth Headphones, Transparency Mode, Adaptive, Personalized Spatial Audio, White",
+    "link": "https://www.amazon.com/dp/B0CHWRXH8B",
+    "brand": "Apple",
+    "brand_url": "https://www.amazon.com/stores/Apple/page/77D9E1F7-0337-4282-9DB6-B6B8FB2DC98D?lp_asin=B0CHWRXH8B&ref_=ast_bln",
+    "manufacturer": null,
+    "model_number": null,
+    "price": {
+      "value": 265.77,
+      "currency": "USD",
+      "symbol": "$",
+      "raw": "$265.77"
+    },
+    "list_price": null,
+    "savings_amount": null,
+    "discount_percent": null,
+    "rating": 4.7,
+    "ratings_total": 28884,
+    "rating_breakdown": null,
+    "bought_past_month": "50+ boughtin past month",
+    "in_stock": true,
+    "availability": "In Stock",
+    "feature_bullets": [
+      "RICHER AUDIO EXPERIENCE — The Apple-designed H2 chip helps to create more intelligent noise cancellation and deeply immersive sound. The low-distortion, custom-built driver delivers crisp, clear high notes and full, rich bass in stunning definition.",
+      "NEXT-LEVEL ACTIVE NOISE CANCELLATION — Up to 2x more Active Noise Cancellation for dramatically less noise when you want to focus. Transparency mode lets you hear the world around you, and Adaptive Audio seamlessly blends Active Noise Cancellation and Transparency mode for the best listening experience in any environment.",
+      "CUSTOMIZABLE FIT — Includes four pairs of silicone tips (XS, S, M, L) to fit a wide range of ears and provide all-day comfort. The tips create an acoustic seal to help keep out noise and secure AirPods Pro in place."
+    ],
+    "description": null,
+    "main_image": "https://m.media-amazon.com/images/I/51NRGHU2NoL._AC_SL1500_.jpg",
+    "images": [
+      "https://m.media-amazon.com/images/I/51NRGHU2NoL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51NRGHU2NoL._AC_SX342_.jpg",
+      "https://m.media-amazon.com/images/I/51NRGHU2NoL._AC_SX385_.jpg",
+      "https://m.media-amazon.com/images/I/51NRGHU2NoL._AC_SX425_.jpg",
+      "https://m.media-amazon.com/images/I/51NRGHU2NoL._AC_SX466_.jpg",
+      "https://m.media-amazon.com/images/I/51NRGHU2NoL._AC_SX522_.jpg",
+      "https://m.media-amazon.com/images/I/51NRGHU2NoL._AC_SX569_.jpg",
+      "https://m.media-amazon.com/images/I/51NRGHU2NoL._AC_SX679_.jpg"
+    ],
+    "images_count": 8,
+    "videos": [],
+    "videos_count": 0,
+    "has_aplus_content": false,
+    "variants": [
+      {
+        "asin": "B0CHWRXH8B",
+        "attributes": {
+          "Style": "Pro Gen 2"
+        },
+        "price": null,
+        "is_current": true
+      }
+    ],
+    "variant_asins": [
+      "B0CHWRXH8B"
+    ],
+    "categories": [],
+    "bestsellers_rank": [],
+    "attributes": {},
+    "specifications": {},
+    "dimensions": null,
+    "weight": null,
+    "first_available": null,
+    "country_of_origin": null,
+    "buybox": {
+      "seller_name": "6ave",
+      "seller_id": "ALAQLAKJ574UN",
+      "price": {
+        "value": 265.77,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$265.77"
+      },
+      "fulfillment": null
+    },
+    "sold_by": "6ave",
+    "ships_from": null,
+    "fulfilled_by": null,
+    "is_amazon_seller": false,
+    "badges": {
+      "amazons_choice": true,
+      "amazons_choice_keyword": null,
+      "best_seller": true,
+      "prime": false,
+      "climate_pledge_friendly": false
+    },
+    "coupon": null,
+    "deal": null,
+    "delivery": {
+      "message": "FREE deliveryTomorrow, December 2. Order within1 hr 20 mins.Details",
+      "date": null,
+      "is_free": true
+    },
+    "frequently_bought_together": [],
+    "also_bought": [],
+    "answered_questions": null,
+    "top_reviews": [],
+    "scraped_utc": 1796152156.407408,
+    "scraped_at": "2026-12-01T19:09:16.407408Z"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "asin": "B0CHWRXH8B",
+  "domain": "com",
+  "buybox": {
+    "position": 1,
+    "seller": {
+      "name": "6ave",
+      "id": "ALAQLAKJ574UN",
+      "link": "https://www.amazon.com/gp/aag/main?ie=UTF8&seller=ALAQLAKJ574UN&isAmazonFulfilled=0&asin=B0CHWRXH8B&ref_=olp_merch_name_0",
+      "rating": 4.5,
+      "ratings_total": 113530,
+      "ratings_percentage_positive": 90
+    },
+    "price": {
+      "value": 265.77,
+      "currency": "USD",
+      "symbol": "$",
+      "raw": "$265.77"
+    },
+    "condition": {
+      "is_new": true,
+      "title": "New",
+      "comments": null
+    },
+    "delivery": {
+      "is_free": true,
+      "fulfilled_by_amazon": false,
+      "date": "Thursday, December 3",
+      "price": null
+    },
+    "buybox_winner": true,
+    "is_prime": false,
+    "minimum_order_quantity": null,
+    "maximum_order_quantity": null
+  },
+  "offers": [
+    {
+      "position": 1,
+      "seller": {
+        "name": "6ave",
+        "id": "ALAQLAKJ574UN",
+        "link": "https://www.amazon.com/gp/aag/main?ie=UTF8&seller=ALAQLAKJ574UN&isAmazonFulfilled=0&asin=B0CHWRXH8B&ref_=olp_merch_name_0",
+        "rating": 4.5,
+        "ratings_total": 113530,
+        "ratings_percentage_positive": 90
+      },
+      "price": {
+        "value": 265.77,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$265.77"
+      },
+      "condition": {
+        "is_new": true,
+        "title": "New",
+        "comments": null
+      },
+      "delivery": {
+        "is_free": true,
+        "fulfilled_by_amazon": false,
+        "date": "Thursday, December 3",
+        "price": null
+      },
+      "buybox_winner": true,
+      "is_prime": false,
+      "minimum_order_quantity": null,
+      "maximum_order_quantity": null
+    },
+    {
+      "position": 2,
+      "seller": {
+        "name": "6ave",
+        "id": "ALAQLAKJ574UN",
+        "link": "https://www.amazon.com/gp/aag/main?ie=UTF8&seller=ALAQLAKJ574UN&isAmazonFulfilled=0&asin=B0CHWRXH8B&ref_=olp_merch_name_1",
+        "rating": 4.5,
+        "ratings_total": 113530,
+        "ratings_percentage_positive": 90
+      },
+      "price": {
+        "value": 277.8,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$277.80"
+      },
+      "condition": {
+        "is_new": true,
+        "title": "New",
+        "comments": null
+      },
+      "delivery": {
+        "is_free": true,
+        "fulfilled_by_amazon": false,
+        "date": "Tomorrow, December 2",
+        "price": null
+      },
+      "buybox_winner": false,
+      "is_prime": false,
+      "minimum_order_quantity": null,
+      "maximum_order_quantity": null
+    }
+  ],
+  "total_offers": 2,
+  "scraped_utc": 1796152158.440356,
+  "scraped_at": "2026-12-01T19:09:18.440356Z"
+}

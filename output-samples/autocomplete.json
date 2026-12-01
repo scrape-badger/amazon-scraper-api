@@ -1,0 +1,46 @@
+{
+  "query": "wireless ear",
+  "domain": "com",
+  "suggestions": [
+    {
+      "value": "wireless earbuds",
+      "alias": "nb_sb_ss_i_1_12"
+    },
+    {
+      "value": "wireless earbuds bluetooth",
+      "alias": "nb_sb_ss_i_2_12"
+    },
+    {
+      "value": "wireless earbuds noise cancelling",
+      "alias": "nb_sb_ss_i_3_12"
+    },
+    {
+      "value": "tozo wireless earbuds",
+      "alias": "nb_sb_ss_i_4_12"
+    },
+    {
+      "value": "wireless earphones",
+      "alias": "nb_sb_ss_i_5_12"
+    },
+    {
+      "value": "in ear wireless earphones",
+      "alias": "nb_sb_ss_i_6_12"
+    },
+    {
+      "value": "wireless earbuds for iphone",
+      "alias": "nb_sb_ss_i_7_12"
+    },
+    {
+      "value": "true wireless earbuds",
+      "alias": "nb_sb_ss_i_8_12"
+    },
+    {
+      "value": "wireless earbuds jbl",
+      "alias": "nb_sb_ss_i_9_12"
+    },
+    {
+      "value": "sport wireless earphones",
+      "alias": "nb_sb_ss_i_10_12"
+    }
+  ]
+}

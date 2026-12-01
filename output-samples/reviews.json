@@ -1,0 +1,44 @@
+{
+  "asin": "B0CHWRXH8B",
+  "domain": "com",
+  "reviews": [
+    {
+      "id": "carouselModal_IMAGE_R1PQX3FG6BD7WJ",
+      "title": "Really really really good.***Update***",
+      "body": "I am a rare duck in the tech space as I really don't have a preference between Android and iOS. I have traditionally carried an Android phone and used Apple tablets and laptops. I just honestly find Samsung's innovation in hardware more intriguing. That said, I recently bought a new iPhone 15 Pro for a second phone to leave in my house and saw these new Airpods on sale, so I scooped them. The move to USBC convinced me I need to try both. I have used darn near every credible earbud that has come to market in the last four years. Sony, Bose, B&W, Anker, Apple, Beats, Sennheiser, and many others. I have been chasing the perfect set. I think I found them here or, at the very least, found the closest thing there is to perfection. Here are my thoughts on the new Airpods Pro2:",
+      "rating": 5.0,
+      "date_raw": "Reviewed in the United States on October 25, 2023",
+      "date_utc": 1698192000.0,
+      "date_at": "2023-10-25T00:00:00Z",
+      "review_country": "the United States",
+      "is_global_review": false,
+      "profile": {
+        "name": null,
+        "link": null,
+        "id": null,
+        "image": null
+      },
+      "verified_purchase": false,
+      "vine_program": false,
+      "helpful_votes": null,
+      "variant": null,
+      "images": []
+    }
+  ],
+  "rating": 4.7,
+  "ratings_total": 28884,
+  "rating_breakdown": {
+    "five_star": 87,
+    "four_star": 8,
+    "three_star": 2,
+    "two_star": 0,
+    "one_star": 3
+  },
+  "pagination": {
+    "current_page": 1,
+    "total_pages": 1,
+    "total_results": 1
+  },
+  "scraped_utc": 1796152170.483969,
+  "scraped_at": "2026-12-01T19:09:30.483969Z"
+}

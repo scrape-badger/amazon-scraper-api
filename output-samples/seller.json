@@ -1,0 +1,40 @@
+{
+  "domain": "com",
+  "seller": {
+    "seller_id": "ALAQLAKJ574UN",
+    "name": "6ave",
+    "link": "https://www.amazon.com/sp?seller=ALAQLAKJ574UN",
+    "rating": 4.5,
+    "ratings_total": 45,
+    "ratings_percentage_positive": 90,
+    "feedback": {
+      "lifetime": {
+        "positive": null,
+        "neutral": null,
+        "negative": null,
+        "count": 113530
+      },
+      "12mo": {
+        "positive": null,
+        "neutral": null,
+        "negative": null,
+        "count": 1244
+      },
+      "90d": {
+        "positive": null,
+        "neutral": null,
+        "negative": null,
+        "count": 237
+      },
+      "30d": {
+        "positive": null,
+        "neutral": null,
+        "negative": null,
+        "count": 54
+      }
+    },
+    "business_name": "6TH AVENUE EXPRESS LLC",
+    "business_address": "50 Atrium Drive, SOMERSET, NJ, 08873, US",
+    "member_since": null
+  }
+}

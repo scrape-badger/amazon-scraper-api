@@ -1,0 +1,61 @@
+{
+  "domain": "com",
+  "seller_id": "ALAQLAKJ574UN",
+  "feedback": [
+    {
+      "rating": 1.0,
+      "comment": "This is not a new item. This is a used item.",
+      "rater": "By Kirk B. on December 1, 2026.",
+      "date_raw": "By Kirk B. on December 1, 2026.",
+      "date_utc": null,
+      "date_at": null
+    },
+    {
+      "rating": 1.0,
+      "comment": "WHY IS THERE A RESTOCKING FEE OF $199PLUS",
+      "rater": "By MB on December 1, 2026.",
+      "date_raw": "By MB on December 1, 2026.",
+      "date_utc": null,
+      "date_at": null
+    },
+    {
+      "rating": 2.0,
+      "comment": "Ordered a computer monitor in \"mint\" condition and it came broken. Upon a full return, seller charged a restocking fee of over $100 and refunded $0.00 to my acc...Ordered a computer monitor in \"mint\" condition and it came broken. Upon a full return, seller charged a restocking fee of over $100 and refunded $0.00 to my account. Thankful for Amazon customer service who helped me get my full refund. Very disappointed in this seller. Just beware of what you order and how they respond.",
+      "rater": "By Mindy on November 30, 2026.",
+      "date_raw": "By Mindy on November 30, 2026.",
+      "date_utc": null,
+      "date_at": null
+    },
+    {
+      "rating": 1.0,
+      "comment": "Do not buy products from this seller. They sent me the wrong item instead of the one I ordered. I returned that item, but they still didn't refund my money. Ple...Do not buy products from this seller. They sent me the wrong item instead of the one I ordered. I returned that item, but they still didn't refund my money. Please do not trust this seller.",
+      "rater": "By kaan t. on November 28, 2026.",
+      "date_raw": "By kaan t. on November 28, 2026.",
+      "date_utc": null,
+      "date_at": null
+    },
+    {
+      "rating": 1.0,
+      "comment": "Awful customer service! Never again",
+      "rater": "By Monika on November 28, 2026.",
+      "date_raw": "By Monika on November 28, 2026.",
+      "date_utc": null,
+      "date_at": null
+    },
+    {
+      "rating": 0.0,
+      "comment": "template-truncated-texttemplate-expanded-text",
+      "rater": "By template-rater on template-date.",
+      "date_raw": "By template-rater on template-date.",
+      "date_utc": null,
+      "date_at": null
+    }
+  ],
+  "pagination": {
+    "current_page": 1,
+    "total_pages": null,
+    "total_results": null
+  },
+  "scraped_utc": 1796152179.127064,
+  "scraped_at": "2026-12-01T19:09:39.127064Z"
+}

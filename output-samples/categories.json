@@ -1,0 +1,124 @@
+{
+  "categories": [
+    {
+      "name": "All Departments",
+      "alias": "all",
+      "search_alias": "aps",
+      "bestseller_node": null
+    },
+    {
+      "name": "Electronics",
+      "alias": "electronics",
+      "search_alias": "electronics",
+      "bestseller_node": "electronics"
+    },
+    {
+      "name": "Computers & Accessories",
+      "alias": "computers",
+      "search_alias": "computers",
+      "bestseller_node": "computers"
+    },
+    {
+      "name": "Books",
+      "alias": "books",
+      "search_alias": "stripbooks",
+      "bestseller_node": "books"
+    },
+    {
+      "name": "Home & Kitchen",
+      "alias": "home",
+      "search_alias": "garden",
+      "bestseller_node": "kitchen"
+    },
+    {
+      "name": "Toys & Games",
+      "alias": "toys",
+      "search_alias": "toys-and-games",
+      "bestseller_node": "toys-and-games"
+    },
+    {
+      "name": "Clothing, Shoes & Jewelry",
+      "alias": "fashion",
+      "search_alias": "fashion",
+      "bestseller_node": "fashion"
+    },
+    {
+      "name": "Beauty & Personal Care",
+      "alias": "beauty",
+      "search_alias": "beauty",
+      "bestseller_node": "beauty"
+    },
+    {
+      "name": "Health & Household",
+      "alias": "health",
+      "search_alias": "hpc",
+      "bestseller_node": "hpc"
+    },
+    {
+      "name": "Sports & Outdoors",
+      "alias": "sports",
+      "search_alias": "sporting",
+      "bestseller_node": "sporting-goods"
+    },
+    {
+      "name": "Tools & Home Improvement",
+      "alias": "tools",
+      "search_alias": "tools",
+      "bestseller_node": "hi"
+    },
+    {
+      "name": "Automotive",
+      "alias": "automotive",
+      "search_alias": "automotive",
+      "bestseller_node": "automotive"
+    },
+    {
+      "name": "Pet Supplies",
+      "alias": "pets",
+      "search_alias": "pets",
+      "bestseller_node": "pet-supplies"
+    },
+    {
+      "name": "Grocery & Gourmet Food",
+      "alias": "grocery",
+      "search_alias": "grocery",
+      "bestseller_node": "grocery"
+    },
+    {
+      "name": "Office Products",
+      "alias": "office",
+      "search_alias": "office-products",
+      "bestseller_node": "office-products"
+    },
+    {
+      "name": "Video Games",
+      "alias": "videogames",
+      "search_alias": "videogames",
+      "bestseller_node": "videogames"
+    },
+    {
+      "name": "Baby",
+      "alias": "baby",
+      "search_alias": "baby-products",
+      "bestseller_node": "baby-products"
+    },
+    {
+      "name": "Garden & Outdoor",
+      "alias": "garden",
+      "search_alias": "lawngarden",
+      "bestseller_node": "lawngarden"
+    },
+    {
+      "name": "Musical Instruments",
+      "alias": "music",
+      "search_alias": "mi",
+      "bestseller_node": "musical-instruments"
+    },
+    {
+      "name": "Industrial & Scientific",
+      "alias": "industrial",
+      "search_alias": "industrial",
+      "bestseller_node": "industrial"
+    }
+  ]
+}
