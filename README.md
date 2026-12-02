@@ -184,7 +184,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (27 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (31 KB)
 
 ### Get product details
 
@@ -262,7 +262,7 @@ print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 
 ### Get product reviews
 
-Customer reviews for an ASIN, filtered, sorted and paginated.
+Customer reviews for an ASIN, filtered, sorted and paginated. Public reviews are the ones Amazon shows to signed-out visitors. Some marketplaces, amazon.com among them, currently show none; there the call answers 422 and isn't billed.
 
 `GET /v1/amazon/products/{asin}/reviews` · Credits: 13 · [Docs](https://docs.scrapebadger.com/api-reference/endpoint/amazon/get-reviews?utm_source=github&utm_medium=referral&utm_campaign=repos&utm_content=amazon-scraper-api)
 
@@ -288,13 +288,13 @@ import requests
 
 API_KEY = os.environ["SCRAPEBADGER_API_KEY"]
 
-asin = "B0CHWRXH8B"
+asin = "B0CHX1W1XY"
 
 response = requests.get(
     f"https://scrapebadger.com/v1/amazon/products/{asin}/reviews",
     headers={"X-API-Key": API_KEY},
     params={
-        "domain": "com",
+        "domain": "de",
     },
     timeout=120,
 )
@@ -302,7 +302,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/reviews.mjs) · [cURL](examples/curl/reviews.sh) · [Output sample](output-samples/reviews.json) (1 KB)
+[Node.js](examples/nodejs/reviews.mjs) · [cURL](examples/curl/reviews.sh) · [Output sample](output-samples/reviews.json) (3 KB)
 
 ### Get bestsellers by category
 
@@ -337,7 +337,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/bestsellers.mjs) · [cURL](examples/curl/bestsellers.sh) · [Output sample](output-samples/bestsellers.json) (19 KB)
+[Node.js](examples/nodejs/bestsellers.mjs) · [cURL](examples/curl/bestsellers.sh) · [Output sample](output-samples/bestsellers.json) (20 KB)
 
 ### Get new releases by category
 
@@ -406,7 +406,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/deals.mjs) · [cURL](examples/curl/deals.sh) · [Output sample](output-samples/deals.json) (24 KB)
+[Node.js](examples/nodejs/deals.mjs) · [cURL](examples/curl/deals.sh) · [Output sample](output-samples/deals.json) (25 KB)
 
 ### Browse a category node
 
@@ -442,7 +442,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/category.mjs) · [cURL](examples/curl/category.sh) · [Output sample](output-samples/category.json) (29 KB)
+[Node.js](examples/nodejs/category.mjs) · [cURL](examples/curl/category.sh) · [Output sample](output-samples/category.json) (42 KB)
 
 ### Get keyword suggestions
 
@@ -653,25 +653,25 @@ A real response from `GET /v1/amazon/search`, trimmed to the first items of each
   "results": [
     {
       "position": 1,
-      "asin": "B0H9VNRXWX",
-      "title": "Raycon The Fitness Noise Cancelling Earbuds, 2nd Gen, Black",
-      "link": "https://www.amazon.com/dp/B0H9VNRXWX",
-      "image": "https://m.media-amazon.com/images/I/71ujGSYbI4L._AC_UY218_.jpg",
+      "asin": "B09DT48V16",
+      "title": "TAGRY Bluetooth Headphones True Wireless Earbuds 60H Playback LED Power Display Earphones with Wireless Charging Case IPX5 Waterproof in-Ear Ear buds with Mic for TV Smart Phone Laptop Computer Sports",
+      "link": "https://www.amazon.com/dp/B09DT48V16",
+      "image": "https://m.media-amazon.com/images/I/61uEvVoizoL._AC_UY218_.jpg",
       "price": {
-        "value": 119.98,
+        "value": 35.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$119.98"
+        "raw": "$35.99"
       },
       "list_price": null,
       "unit_price": null,
-      "rating": 4.3,
-      "ratings_total": 1804,
+      "rating": 4.4,
+      "ratings_total": 90260,
       "is_prime": false,
       "is_sponsored": true,
       "is_amazons_choice": false,
       "is_best_seller": false,
-      "bought_past_month": null,
+      "bought_past_month": "10K+ bought in past month",
       "coupon": null,
       "availability": null
     }
@@ -681,8 +681,8 @@ A real response from `GET /v1/amazon/search`, trimmed to the first items of each
     "total_pages": 20,
     "total_results": 20000
   },
-  "scraped_utc": 1796151994.30383,
-  "scraped_at": "2026-12-01T19:06:34.303830Z"
+  "scraped_utc": 1796170056.320428,
+  "scraped_at": "2026-12-02T00:07:36.320428Z"
 }
 ```
 

@@ -75,11 +75,11 @@
         "symbol": "$",
         "raw": "$265.77"
       },
-      "fulfillment": null
+      "fulfillment": "6ave"
     },
     "sold_by": "6ave",
-    "ships_from": null,
-    "fulfilled_by": null,
+    "ships_from": "6ave",
+    "fulfilled_by": "6ave",
     "is_amazon_seller": false,
     "badges": {
       "amazons_choice": true,
@@ -91,7 +91,7 @@
     "coupon": null,
     "deal": null,
     "delivery": {
-      "message": "FREE deliveryTomorrow, December 2. Order within1 hr 20 mins.Details",
+      "message": "FREE deliveryThursday, December 10.DetailsOr fastest deliveryFriday, December 4.Details",
       "date": null,
       "is_free": true
     },
@@ -99,7 +99,7 @@
     "also_bought": [],
     "answered_questions": null,
     "top_reviews": [],
-    "scraped_utc": 1796152156.407408,
-    "scraped_at": "2026-12-01T19:09:16.407408Z"
+    "scraped_utc": 1796170058.506731,
+    "scraped_at": "2026-12-02T00:07:38.506731Z"
   }
 }

@@ -1,11 +1,15 @@
 // Get product reviews with the ScrapeBadger Amazon Scraper API.
 //
+// Public reviews are the ones Amazon shows to signed-out visitors. Some marketplaces,
+// amazon.com among them, currently show none; there the call answers 422 and isn't
+// billed.
+//
 // Run:  SCRAPEBADGER_API_KEY=your_key node examples/nodejs/reviews.mjs  (Node.js 18+)
 // Docs: https://docs.scrapebadger.com/api-reference/endpoint/amazon/get-reviews
 
-const asin = 'B0CHWRXH8B';
+const asin = 'B0CHX1W1XY';
 const params = new URLSearchParams({
-  domain: 'com',
+  domain: 'de',
 });
 
 const response = await fetch(`https://scrapebadger.com/v1/amazon/products/${encodeURIComponent(asin)}/reviews?${params}`, {

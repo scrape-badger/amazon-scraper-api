@@ -3,6 +3,14 @@
   "seller_id": "ALAQLAKJ574UN",
   "feedback": [
     {
+      "rating": 4.0,
+      "comment": "nice thanks.",
+      "rater": "By samuel on December 1, 2026.",
+      "date_raw": "By samuel on December 1, 2026.",
+      "date_utc": null,
+      "date_at": null
+    },
+    {
       "rating": 1.0,
       "comment": "This is not a new item. This is a used item.",
       "rater": "By Kirk B. on December 1, 2026.",
@@ -35,14 +43,6 @@
       "date_at": null
     },
     {
-      "rating": 1.0,
-      "comment": "Awful customer service! Never again",
-      "rater": "By Monika on November 28, 2026.",
-      "date_raw": "By Monika on November 28, 2026.",
-      "date_utc": null,
-      "date_at": null
-    },
-    {
       "rating": 0.0,
       "comment": "template-truncated-texttemplate-expanded-text",
       "rater": "By template-rater on template-date.",
@@ -56,6 +56,6 @@
     "total_pages": null,
     "total_results": null
   },
-  "scraped_utc": 1796152179.127064,
-  "scraped_at": "2026-12-01T19:09:39.127064Z"
+  "scraped_utc": 1796170075.157013,
+  "scraped_at": "2026-12-02T00:07:55.157013Z"
 }

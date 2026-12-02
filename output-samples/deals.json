@@ -54,35 +54,10 @@
     },
     {
       "position": 3,
-      "asin": "B093DZD54Q",
-      "title": "Moccamaster 53949 KBGV Select Coffee Maker, Stone Grey, 40 ounce, 10-Cup, 1.25L",
-      "link": "https://www.amazon.com/Moccamaster-53949-Select-Coffee-10-Cup/dp/B093DZD54Q",
-      "image": "https://m.media-amazon.com/images/I/91hyLLPV8aS.jpg",
-      "deal_price": {
-        "value": 247.94,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "247.94"
-      },
-      "list_price": {
-        "value": 369.0,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "369.0"
-      },
-      "discount_percent": 33.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Ends in",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 4,
-      "asin": "B0B6Q7K5KG",
+      "asin": "B0GXGVG6J4",
       "title": "Carhartt Men's Iconic K288 Logo Sweatshirt",
-      "link": "https://www.amazon.com/Carhartt-Iconic-K288-Sweatshirt-3X-Large/dp/B0B6Q7K5KG",
-      "image": "https://m.media-amazon.com/images/I/51PkC6XZZsL.jpg",
+      "link": "https://www.amazon.com/Carhartt-K288-Sweatshirt-Superstorm-XX-Large/dp/B0GXGVG6J4",
+      "image": "https://m.media-amazon.com/images/I/51EGMrLelrL.jpg",
       "deal_price": {
         "value": 44.99,
         "currency": "USD",
@@ -90,12 +65,12 @@
         "raw": "44.99"
       },
       "list_price": {
-        "value": 64.99,
+        "value": 59.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "64.99"
+        "raw": "59.99"
       },
-      "discount_percent": 31.0,
+      "discount_percent": 25.0,
       "deal_type": "BEST_DEAL",
       "is_lightning_deal": false,
       "badge": "Limited time deal",
@@ -103,47 +78,22 @@
       "ends_at": null
     },
     {
-      "position": 5,
-      "asin": "B0CZPHPJLN",
-      "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
-      "link": "https://www.amazon.com/Beats-Solo-Ear-Headphones-Compatible/dp/B0CZPHPJLN",
-      "image": "https://m.media-amazon.com/images/I/51ullEjK3TL.jpg",
+      "position": 4,
+      "asin": "B00004SGFW",
+      "title": "KitchenAid Classic Series 4.5 Quart Tilt-Head Stand Mixer K45SS, White | 10 Speeds, Durable Metal construction, 59 Touchpoints for Thorough Mixing, Compatible with KitchenAid Attachments",
+      "link": "https://www.amazon.com/KitchenAid-construction-Touchpoints-Compatible-Attachments/dp/B00004SGFW",
+      "image": "https://m.media-amazon.com/images/I/715hKsuFmKL.jpg",
       "deal_price": {
-        "value": 99.95,
+        "value": 279.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "99.95"
+        "raw": "279.99"
       },
       "list_price": {
-        "value": 199.95,
+        "value": 399.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "199.95"
-      },
-      "discount_percent": 50.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Limited time deal",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 6,
-      "asin": "B0G3MBFXF1",
-      "title": "UGG Women's Classic Micro | Casual Boots",
-      "link": "https://www.amazon.com/UGG-Womens-Classic-Micro-Orchid/dp/B0G3MBFXF1",
-      "image": "https://m.media-amazon.com/images/I/81zx-w4FSwL.jpg",
-      "deal_price": {
-        "value": 97.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "97.99"
-      },
-      "list_price": {
-        "value": 139.95,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "139.95"
+        "raw": "399.99"
       },
       "discount_percent": 30.0,
       "deal_type": "BEST_DEAL",
@@ -153,7 +103,7 @@
       "ends_at": null
     },
     {
-      "position": 7,
+      "position": 5,
       "asin": "B00CH9QWOU",
       "title": "Breville BES870XL Barista Express Espresso Machine, Brushed Stainless Steel | Craft café-quality espresso shots, lattes and cappuccinos at home with this manual coffee maker with built-in grinder",
       "link": "https://www.amazon.com/Breville-BES870XL-Barista-Express-Espresso/dp/B00CH9QWOU",
@@ -178,11 +128,36 @@
       "ends_at": null
     },
     {
-      "position": 8,
-      "asin": "B0C8PSMPTH",
-      "title": "Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC - Sandstone | USB-C Lossless Audio, Fast Fuel Charging, Great for Travel & Commuting, Foldable Design, Apple & Android Compatible",
-      "link": "https://www.amazon.com/Beats-Studio-Pro-Personalized-Compatibility/dp/B0C8PSMPTH",
-      "image": "https://m.media-amazon.com/images/I/51t0IE0zjaL.jpg",
+      "position": 6,
+      "asin": "B0CZPHPJLN",
+      "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
+      "link": "https://www.amazon.com/Beats-Solo-Ear-Headphones-Compatible/dp/B0CZPHPJLN",
+      "image": "https://m.media-amazon.com/images/I/51ullEjK3TL.jpg",
+      "deal_price": {
+        "value": 99.95,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "99.95"
+      },
+      "list_price": {
+        "value": 199.95,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "199.95"
+      },
+      "discount_percent": 50.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Limited time deal",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 7,
+      "asin": "B0C8PR4W22",
+      "title": "Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC - Black | USB-C Lossless Audio, Fast Fuel Charging, Great for Travel & Commuting, Foldable Design, Apple & Android Compatible",
+      "link": "https://www.amazon.com/Beats-Studio-Pro-Personalized-Compatibility/dp/B0C8PR4W22",
+      "image": "https://m.media-amazon.com/images/I/61u-OaDSfQL.jpg",
       "deal_price": {
         "value": 149.0,
         "currency": "USD",
@@ -196,6 +171,31 @@
         "raw": "299.99"
       },
       "discount_percent": 50.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Limited time deal",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 8,
+      "asin": "B0FMN85S4C",
+      "title": "Nike Men's Calm 2.0 Slides",
+      "link": "https://www.amazon.com/Nike-Slides-Sport-Sandal-Coconut/dp/B0FMN85S4C",
+      "image": "https://m.media-amazon.com/images/I/61PWWAXK9eL.jpg",
+      "deal_price": {
+        "value": 41.25,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "41.25"
+      },
+      "list_price": {
+        "value": 55.0,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "55.0"
+      },
+      "discount_percent": 25.0,
       "deal_type": "BEST_DEAL",
       "is_lightning_deal": false,
       "badge": "Limited time deal",
@@ -229,23 +229,23 @@
     },
     {
       "position": 10,
-      "asin": "B0FMMZWKDM",
-      "title": "Nike Men's Calm 2.0 Slides",
-      "link": "https://www.amazon.com/Nike-Slides-Sport-Sandal-Diffused/dp/B0FMMZWKDM",
-      "image": "https://m.media-amazon.com/images/I/615cRIxeSVL.jpg",
+      "asin": "B0H832JH4Z",
+      "title": "Google Pixel 11 Pro - Unlocked Smartphone, Gemini - 256 GB - Obsidian | Android, Gemini Intelligence, 30+ hour battery, 6.3\" Super Actua Display, Pixel HiLight, durable IP68 protection, 120x Zoom",
+      "link": "https://www.amazon.com/Google-Pixel-Pro-Smartphone-Intelligence/dp/B0H832JH4Z",
+      "image": "https://m.media-amazon.com/images/I/71JsJOCSuTL.jpg",
       "deal_price": {
-        "value": 41.25,
+        "value": 749.0,
         "currency": "USD",
         "symbol": "$",
-        "raw": "41.25"
+        "raw": "749.0"
       },
       "list_price": {
-        "value": 55.0,
+        "value": 1099.0,
         "currency": "USD",
         "symbol": "$",
-        "raw": "55.0"
+        "raw": "1099.0"
       },
-      "discount_percent": 25.0,
+      "discount_percent": 32.0,
       "deal_type": "BEST_DEAL",
       "is_lightning_deal": false,
       "badge": "Limited time deal",
@@ -254,306 +254,6 @@
     },
     {
       "position": 11,
-      "asin": "B0CSZ7WBYW",
-      "title": "Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141 | Air fry, roast, reheat, dehydrate, 1750W, 400F max, Fits 4 lbs fries, Nonstick basket, Dishwasher-safe",
-      "link": "https://www.amazon.com/Ninja-Capacity-Dehydrate-Technology-AF141/dp/B0CSZ7WBYW",
-      "image": "https://m.media-amazon.com/images/I/71jfzcXideL.jpg",
-      "deal_price": {
-        "value": 78.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "78.99"
-      },
-      "list_price": {
-        "value": 129.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "129.99"
-      },
-      "discount_percent": 39.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Limited time deal",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 12,
-      "asin": "B0DXXYS4BJ",
-      "title": "Roku Streaming Stick HD with Voice Remote | Compact HD Streaming Device for TV with Roku Voice Remote & Long-Range Wi-Fi - Free & Live Local News, Sports",
-      "link": "https://www.amazon.com/Roku-Streaming-Stick-HD-2025/dp/B0DXXYS4BJ",
-      "image": "https://m.media-amazon.com/images/I/71CBWyQfKhL.jpg",
-      "deal_price": {
-        "value": 19.0,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "19.0"
-      },
-      "list_price": {
-        "value": 39.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "39.99"
-      },
-      "discount_percent": 52.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Limited time deal",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 13,
-      "asin": "B00IJ0ALYS",
-      "title": "DEWALT 20V MAX Cordless Drill and Impact Driver (DCK240C2) | Power Tool Combo Kit, Includes 2 Batteries, Charger and Bag",
-      "link": "https://www.amazon.com/DEWALT-DCK240C2-Lithium-Driver-Impact/dp/B00IJ0ALYS",
-      "image": "https://m.media-amazon.com/images/I/81XPDrUh9sL.jpg",
-      "deal_price": {
-        "value": 129.0,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "129.0"
-      },
-      "list_price": {
-        "value": 239.0,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "239.0"
-      },
-      "discount_percent": 46.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Limited time deal",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 14,
-      "asin": "B0CTNWBT1Z",
-      "title": "JBL Go 4 - Ultra-Portable, Waterproof and Dustproof Bluetooth Speaker, Big JBL Pro Sound with Punchy bass, 7-Hour Built-in Battery, Made in Part with Recycled Materials (Black)",
-      "link": "https://www.amazon.com/JBL-Ultra-Portable-Waterproof-Dustproof-Built/dp/B0CTNWBT1Z",
-      "image": "https://m.media-amazon.com/images/I/71kzInVwzgL.jpg",
-      "deal_price": {
-        "value": 31.95,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "31.95"
-      },
-      "list_price": {
-        "value": 49.95,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "49.95"
-      },
-      "discount_percent": 36.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Limited time deal",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 15,
-      "asin": "B0DT2344N3",
-      "title": "Beats Powerbeats Pro 2 Earbuds, HR Monitor, 45H Battery - Jet Black | Active Noise Cancelling, IPX4 Sweat & Water Resistant, Secure-Fit Earhooks, Works with Apple & Android Devices",
-      "link": "https://www.amazon.com/Beats-Powerbeats-Wireless-Bluetooth-Earbuds/dp/B0DT2344N3",
-      "image": "https://m.media-amazon.com/images/I/51HOUQVBlsL.jpg",
-      "deal_price": {
-        "value": 179.95,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "179.95"
-      },
-      "list_price": {
-        "value": 249.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "249.99"
-      },
-      "discount_percent": 28.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Limited time deal",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 16,
-      "asin": "B01N5UPTZS",
-      "title": "Breville BOV900BSS Smart Oven Air Fryer Pro, Brushed Stainless Steel | Roast, bake, dehydrate and more with countertop oven's 13 functions | Convection setting reduces cook time by up to 30%",
-      "link": "https://www.amazon.com/Breville-BOV900BSS-Convection-Brushed-Stainless/dp/B01N5UPTZS",
-      "image": "https://m.media-amazon.com/images/I/718ih5tMKnL.jpg",
-      "deal_price": {
-        "value": 299.95,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "299.95"
-      },
-      "list_price": {
-        "value": 399.95,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "399.95"
-      },
-      "discount_percent": 25.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Ends in",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 17,
-      "asin": "B0DQVKSHGN",
-      "title": "Dyson Airwrap i.d. Multi-Styler, 6-in-1, Dryer, Curler, No Heat Damage | Allure Winner, For Straight and Wavy hair, Intelligent Hair Dryer & Styler, Coanda Auto Wrap Curling, Salon Blowout",
-      "link": "https://www.amazon.com/Dyson-Airwrap-Multi-Styler-Straight-Ceramic/dp/B0DQVKSHGN",
-      "image": "https://m.media-amazon.com/images/I/51iZ69NaCKL.jpg",
-      "deal_price": {
-        "value": 499.0,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "499.0"
-      },
-      "list_price": {
-        "value": 649.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "649.99"
-      },
-      "discount_percent": 23.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Limited time deal",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 18,
-      "asin": "B00U03708C",
-      "title": "Hammermill Printer Paper, 20 lb Copy Paper, 8.5 x 11 - 10 Ream (5,000 Sheets) - 92 Bright, Made in the USA",
-      "link": "https://www.amazon.com/Hammermill-Printer-Paper-Copy-8-5/dp/B00U03708C",
-      "image": "https://m.media-amazon.com/images/I/715BVj8ZooL.jpg",
-      "deal_price": {
-        "value": 55.51,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "55.51"
-      },
-      "list_price": {
-        "value": 67.42,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "67.42"
-      },
-      "discount_percent": 18.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Limited time deal",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 19,
-      "asin": "B0DDDD8WD6",
-      "title": "Ninja Crispi Glass Air Fryer, 4-in-1, Grey, FN101GY | Max crisp, bake, air fry, recrisp, 450F max, 4 Qt and 6 Cup Glassware, PFAS-free glass",
-      "link": "https://www.amazon.com/Ninja-Microwave-Dishwasher-Containers-FN101GY/dp/B0DDDD8WD6",
-      "image": "https://m.media-amazon.com/images/I/71PlYM0-WIL.jpg",
-      "deal_price": {
-        "value": 149.95,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "149.95"
-      },
-      "list_price": {
-        "value": 179.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "179.99"
-      },
-      "discount_percent": 17.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Limited time deal",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 20,
-      "asin": "B0D526SYJH",
-      "title": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Sage | Triple wall insulated, circular flip straw, leak-resistant, swivel handle, BPA-free, dishwasher safe",
-      "link": "https://www.amazon.com/HydroJug-Sport-Stainless-Insulated-Dishwasher/dp/B0D526SYJH",
-      "image": "https://m.media-amazon.com/images/I/51KfRSsxklL.jpg",
-      "deal_price": {
-        "value": 20.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "20.99"
-      },
-      "list_price": {
-        "value": 34.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "34.99"
-      },
-      "discount_percent": 40.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Ends in",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 21,
-      "asin": "B0DJMP6T3N",
-      "title": "BISSELL Little Green Mini Portable Carpet Cleaner, 4075 | HydroRinse self-cleaning tool; 4-in. tough stain tool; upholstery & car detailing; Tea Green color",
-      "link": "https://www.amazon.com/BISSELL-Upholstery-HydroRinse-Self-Cleaning-4075/dp/B0DJMP6T3N",
-      "image": "https://m.media-amazon.com/images/I/71Zg+lIkXeL.jpg",
-      "deal_price": {
-        "value": 79.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "79.99"
-      },
-      "list_price": {
-        "value": 99.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "99.99"
-      },
-      "discount_percent": 20.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Limited time deal",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 22,
-      "asin": "B003OXNBYC",
-      "title": "KitchenAid Classic Series 4.5 Quart Tilt-Head Stand Mixer K45SS, Onyx Black | 10 Speeds, Durable Metal construction, 59 Touchpoints for Thorough Mixing, Compatible with KitchenAid Attachments",
-      "link": "https://www.amazon.com/KitchenAid-construction-Touchpoints-Compatible-Attachments/dp/B003OXNBYC",
-      "image": "https://m.media-amazon.com/images/I/71FZXTdxztL.jpg",
-      "deal_price": {
-        "value": 279.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "279.99"
-      },
-      "list_price": {
-        "value": 399.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "399.99"
-      },
-      "discount_percent": 30.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Limited time deal",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 23,
       "asin": "B0DSGJCS47",
       "title": "Shark CryoGlow LED Face Mask, Red Light Therapy, Under-Eye Cooling, FW312 | Red, Blue & Deep Infrared Light, Skincare Device for Fine Lines & Acne, Clinically Tested & FDA-Cleared, 4 Modes, Blue Frost​",
       "link": "https://www.amazon.com/Shark-CryoGlow-Under-Eye-Anti-Ageing-FW312/dp/B0DSGJCS47",
@@ -578,61 +278,11 @@
       "ends_at": null
     },
     {
-      "position": 24,
-      "asin": "B0F3PT1VBL",
-      "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones Midnight Blue | HD NC Processor QN3, 12 Microphones, Adaptive NC Optimizer, Mastered by Engineers, Studio-Quality, Up to 30 Hrs of Battery",
-      "link": "https://www.amazon.com/Sony-WH-1000XM6-Headphones-Microphones-Studio-Quality/dp/B0F3PT1VBL",
-      "image": "https://m.media-amazon.com/images/I/61drDn6HJRL.jpg",
-      "deal_price": {
-        "value": 348.0,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "348.0"
-      },
-      "list_price": {
-        "value": 459.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "459.99"
-      },
-      "discount_percent": 24.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Limited time deal",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 25,
-      "asin": "B0HBZPBVQJ",
-      "title": "Beats 360 Wireless Over-Ear Headphones – Black with Black Knit Cushions | High-Fidelity Noise-Cancelling Headphones with Interchangeable Knit Cushions, Sweat & Water Resistance, Incredible Comfort",
-      "link": "https://www.amazon.com/Beats-Wireless-Over-Ear-Headphones-Noise-Cancelling/dp/B0HBZPBVQJ",
-      "image": "https://m.media-amazon.com/images/I/613fcAR6N4L.jpg",
-      "deal_price": {
-        "value": 249.0,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "249.0"
-      },
-      "list_price": {
-        "value": 349.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "349.99"
-      },
-      "discount_percent": 29.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Ends in",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 26,
-      "asin": "B0D45PK5V4",
-      "title": "Ninja® Luxe Café Premier 3-in-1 Espresso Machine, Stainless Steel, ES601 | Guided Barista Assist Technology for consistent results, dual froth system for hot or cold microfoam",
-      "link": "https://www.amazon.com/Ninja-Hands-Free-Cappuccinos-Stainless-ES601/dp/B0D45PK5V4",
-      "image": "https://m.media-amazon.com/images/I/61D9GtphxuL.jpg",
+      "position": 12,
+      "asin": "B0HDVVDGZW",
+      "title": "Dyson Airwrap i.d. Multi-Styler, 6-in-1, Dryer, Curler, No Heat Damage | Allure Winner, For Straight and Wavy hair, Intelligent Hair Dryer & Styler, Coanda Auto Wrap Curling, Salon Blowout",
+      "link": "https://www.amazon.com/Dyson-Airwrap-Multi-Styler-Straight-Intelligent/dp/B0HDVVDGZW",
+      "image": "https://m.media-amazon.com/images/I/61wqCby5ZzL.jpg",
       "deal_price": {
         "value": 499.0,
         "currency": "USD",
@@ -640,35 +290,10 @@
         "raw": "499.0"
       },
       "list_price": {
-        "value": 599.99,
+        "value": 649.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "599.99"
-      },
-      "discount_percent": 17.0,
-      "deal_type": "BEST_DEAL",
-      "is_lightning_deal": false,
-      "badge": "Limited time deal",
-      "ends_at_utc": null,
-      "ends_at": null
-    },
-    {
-      "position": 27,
-      "asin": "B0H5X2GC1Y",
-      "title": "Dell 15.6 Laptop, FHD, Intel Core 3 100U, 8GB RAM, Windows 11 Home | 300 nits Anti-Glare WVA, Intel UHD Graphics, DDR5, 512GB SSD, Wi‑Fi 6, Bluetooth, Carbon Black, 3‑Cell 41WHr Battery, DC15250",
-      "link": "https://www.amazon.com/Dell-Windows-Anti-Glare-Graphics-Bluetooth/dp/B0H5X2GC1Y",
-      "image": "https://m.media-amazon.com/images/I/71Jz4wLU8JL.jpg",
-      "deal_price": {
-        "value": 399.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "399.99"
-      },
-      "list_price": {
-        "value": 519.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "519.99"
+        "raw": "649.99"
       },
       "discount_percent": 23.0,
       "deal_type": "BEST_DEAL",
@@ -678,7 +303,107 @@
       "ends_at": null
     },
     {
-      "position": 28,
+      "position": 13,
+      "asin": "B0DT2344N3",
+      "title": "Beats Powerbeats Pro 2 Earbuds, HR Monitor, 45H Battery - Jet Black | Active Noise Cancelling, IPX4 Sweat & Water Resistant, Secure-Fit Earhooks, Works with Apple & Android Devices",
+      "link": "https://www.amazon.com/Beats-Powerbeats-Wireless-Bluetooth-Earbuds/dp/B0DT2344N3",
+      "image": "https://m.media-amazon.com/images/I/51HOUQVBlsL.jpg",
+      "deal_price": {
+        "value": 179.95,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "179.95"
+      },
+      "list_price": {
+        "value": 249.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "249.99"
+      },
+      "discount_percent": 28.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Limited time deal",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 14,
+      "asin": "B0DXXYS4BJ",
+      "title": "Roku Streaming Stick HD with Voice Remote | Compact HD Streaming Device for TV with Roku Voice Remote & Long-Range Wi-Fi - Free & Live Local News, Sports",
+      "link": "https://www.amazon.com/Roku-Streaming-Stick-HD-2025/dp/B0DXXYS4BJ",
+      "image": "https://m.media-amazon.com/images/I/71CBWyQfKhL.jpg",
+      "deal_price": {
+        "value": 19.0,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "19.0"
+      },
+      "list_price": {
+        "value": 39.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "39.99"
+      },
+      "discount_percent": 52.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Limited time deal",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 15,
+      "asin": "B0CS3V8M9H",
+      "title": "Ninja Air Fryer XL with MaxCrisp, 6.5 Qt, 6-in-1, Grey, AF181 | Max crisp, air fry, roast, bake, reheat, dehydrate, 1750W, 450F max, Fits 9 lbs wings",
+      "link": "https://www.amazon.com/Ninja-Capacity-Dehydrate-Technology-AF181/dp/B0CS3V8M9H",
+      "image": "https://m.media-amazon.com/images/I/61TH-Ig6i-L.jpg",
+      "deal_price": {
+        "value": 98.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "98.99"
+      },
+      "list_price": {
+        "value": 179.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "179.99"
+      },
+      "discount_percent": 45.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Limited time deal",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 16,
+      "asin": "B00IJ0ALYS",
+      "title": "DEWALT 20V MAX Cordless Drill and Impact Driver (DCK240C2) | Power Tool Combo Kit, Includes 2 Batteries, Charger and Bag",
+      "link": "https://www.amazon.com/DEWALT-DCK240C2-Lithium-Driver-Impact/dp/B00IJ0ALYS",
+      "image": "https://m.media-amazon.com/images/I/81XPDrUh9sL.jpg",
+      "deal_price": {
+        "value": 129.0,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "129.0"
+      },
+      "list_price": {
+        "value": 239.0,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "239.0"
+      },
+      "discount_percent": 46.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Limited time deal",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 17,
       "asin": "B07PQFT83F",
       "title": "Disney Store Official Buzz Lightyear Interactive Talking Action Figure from Toy Story, Features 10+ English Phrases, Interacts with Other Figures and Toys",
       "link": "https://www.amazon.com/Disney-Lightyear-Interactive-Talking-Action/dp/B07PQFT83F",
@@ -703,32 +428,32 @@
       "ends_at": null
     },
     {
-      "position": 29,
-      "asin": "B0CQVWW5QK",
-      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe",
-      "link": "https://www.amazon.com/HydroJug-Traveler-Resistant-Bottle-Reusable-Insulated/dp/B0CQVWW5QK",
-      "image": "https://m.media-amazon.com/images/I/51rnEI9emNL.jpg",
+      "position": 18,
+      "asin": "B0DSC8JF59",
+      "title": "Garmin Instinct® 3 AMOLED, Rugged GPS Smartwatch, 45mm, Black | Bright AMOLED Display, Rugged Design, Metal-Reinforced Bezel, 24/7 Health Monitoring, Built-In Flashlight",
+      "link": "https://www.amazon.com/Garmin-Instinct%C2%AE-Smartwatch-Metal-Reinforced-Flashlight/dp/B0DSC8JF59",
+      "image": "https://m.media-amazon.com/images/I/61OQIbekPNL.jpg",
       "deal_price": {
-        "value": 23.99,
+        "value": 249.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "23.99"
+        "raw": "249.99"
       },
       "list_price": {
-        "value": 39.99,
+        "value": 449.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "39.99"
+        "raw": "449.99"
       },
-      "discount_percent": 40.0,
+      "discount_percent": 44.0,
       "deal_type": "BEST_DEAL",
       "is_lightning_deal": false,
-      "badge": "Ends in",
+      "badge": "Limited time deal",
       "ends_at_utc": null,
       "ends_at": null
     },
     {
-      "position": 30,
+      "position": 19,
       "asin": "B0DWG1K24K",
       "title": "iRobot Roomba 105 Vac Robot Vacuum with AutoEmpty Dock | 7,000 Pa Power-Lifting Suction, Self-Empties for 75 Days, LiDAR Navigation, Multi-Surface Cleaning",
       "link": "https://www.amazon.com/iRobot-Power-Lifting-Self-Empties-Navigation-Multi-Surface/dp/B0DWG1K24K",
@@ -751,6 +476,281 @@
       "badge": "Limited time deal",
       "ends_at_utc": null,
       "ends_at": null
+    },
+    {
+      "position": 20,
+      "asin": "B0CTNTFBNX",
+      "title": "JBL Go 4 - Ultra-Portable Bluetooth Speaker - Blue | Ultra-portable JBL Pro Sound with punchier bass, Up to 7 hours of playtime plus 2 hours with Playtime Boost",
+      "link": "https://www.amazon.com/JBL-Ultra-Portable-Waterproof-Dustproof-Built/dp/B0CTNTFBNX",
+      "image": "https://m.media-amazon.com/images/I/71yLyiSmJRL.jpg",
+      "deal_price": {
+        "value": 31.95,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "31.95"
+      },
+      "list_price": {
+        "value": 49.95,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "49.95"
+      },
+      "discount_percent": 36.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Limited time deal",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 21,
+      "asin": "B0DYC4QMLZ",
+      "title": "HydroJug Sport 40 oz Insulated Stainless Steel Water Bottle, Cream | Triple wall insulated, circular flip straw, leak-resistant, swivel handle, BPA-free, dishwasher safe",
+      "link": "https://www.amazon.com/HydroJug-Sport-Stainless-Insulated-Dishwasher/dp/B0DYC4QMLZ",
+      "image": "https://m.media-amazon.com/images/I/414z25d2pXL.jpg",
+      "deal_price": {
+        "value": 23.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "23.99"
+      },
+      "list_price": {
+        "value": 39.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "39.99"
+      },
+      "discount_percent": 40.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Ends in",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 22,
+      "asin": "B0DJMP6T3N",
+      "title": "BISSELL Little Green Mini Portable Carpet Cleaner, 4075 | HydroRinse self-cleaning tool; 4-in. tough stain tool; upholstery & car detailing; Tea Green color",
+      "link": "https://www.amazon.com/BISSELL-Upholstery-HydroRinse-Self-Cleaning-4075/dp/B0DJMP6T3N",
+      "image": "https://m.media-amazon.com/images/I/71Zg+lIkXeL.jpg",
+      "deal_price": {
+        "value": 79.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "79.99"
+      },
+      "list_price": {
+        "value": 99.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "99.99"
+      },
+      "discount_percent": 20.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Limited time deal",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 23,
+      "asin": "B0DJFBDFZK",
+      "title": "Ninja Crispi Glass Air Fryer, 4-in-1, Stone, FN101ST | Max crisp, bake, air fry, recrisp, 450F max, 4 Qt and 6 Cup Glassware, PFAS-free glass",
+      "link": "https://www.amazon.com/Ninja-Microwave-Dishwasher-Containers-FN101ST/dp/B0DJFBDFZK",
+      "image": "https://m.media-amazon.com/images/I/81+BZx4gmcL.jpg",
+      "deal_price": {
+        "value": 147.51,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "147.51"
+      },
+      "list_price": {
+        "value": 179.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "179.99"
+      },
+      "discount_percent": 18.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Limited time deal",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 24,
+      "asin": "B0GTFH1DNL",
+      "title": "Acer Aspire Go 15 AI Ready Laptop | 15.6\" FHD (1920 x 1080) IPS Display | Intel Core 3 Processor N355 | Intel Graphics | 8GB DDR5 | 128GB UFS | Wi-Fi 6 | Windows 11 Home in S Mode | AG15-32P-352Z",
+      "link": "https://www.amazon.com/Acer-Display-Processor-Graphics-AG15-32P-352Z/dp/B0GTFH1DNL",
+      "image": "https://m.media-amazon.com/images/I/71H8XhwlwpL.jpg",
+      "deal_price": {
+        "value": 299.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "299.99"
+      },
+      "list_price": {
+        "value": 390.7,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "390.7"
+      },
+      "discount_percent": 23.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Limited time deal",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 25,
+      "asin": "B01N5UPTZS",
+      "title": "Breville BOV900BSS Smart Oven Air Fryer Pro, Brushed Stainless Steel | Roast, bake, dehydrate and more with countertop oven's 13 functions | Convection setting reduces cook time by up to 30%",
+      "link": "https://www.amazon.com/Breville-BOV900BSS-Convection-Brushed-Stainless/dp/B01N5UPTZS",
+      "image": "https://m.media-amazon.com/images/I/718ih5tMKnL.jpg",
+      "deal_price": {
+        "value": 299.95,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "299.95"
+      },
+      "list_price": {
+        "value": 399.95,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "399.95"
+      },
+      "discount_percent": 25.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Ends in",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 26,
+      "asin": "B0GPZQYZTJ",
+      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Olive | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe",
+      "link": "https://www.amazon.com/HydroJug-Traveler-Insulated-Tumbler-Handle/dp/B0GPZQYZTJ",
+      "image": "https://m.media-amazon.com/images/I/51RolzVtLcL.jpg",
+      "deal_price": {
+        "value": 23.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "23.99"
+      },
+      "list_price": {
+        "value": 39.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "39.99"
+      },
+      "discount_percent": 40.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Ends in",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 27,
+      "asin": "B0D45PK5V4",
+      "title": "Ninja® Luxe Café Premier 3-in-1 Espresso Machine, Stainless Steel, ES601 | Guided Barista Assist Technology for consistent results, dual froth system for hot or cold microfoam",
+      "link": "https://www.amazon.com/Ninja-Hands-Free-Cappuccinos-Stainless-ES601/dp/B0D45PK5V4",
+      "image": "https://m.media-amazon.com/images/I/61D9GtphxuL.jpg",
+      "deal_price": {
+        "value": 499.0,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "499.0"
+      },
+      "list_price": {
+        "value": 599.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "599.99"
+      },
+      "discount_percent": 17.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Limited time deal",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 28,
+      "asin": "B00U03708C",
+      "title": "Hammermill Printer Paper, 20 lb Copy Paper, 8.5 x 11 - 10 Ream (5,000 Sheets) - 92 Bright, Made in the USA",
+      "link": "https://www.amazon.com/Hammermill-Printer-Paper-Copy-8-5/dp/B00U03708C",
+      "image": "https://m.media-amazon.com/images/I/715BVj8ZooL.jpg",
+      "deal_price": {
+        "value": 55.51,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "55.51"
+      },
+      "list_price": {
+        "value": 67.42,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "67.42"
+      },
+      "discount_percent": 18.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Limited time deal",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 29,
+      "asin": "B08BWWKKKL",
+      "title": "Blackstone® 1883 Original 28\" Omnivore Griddle with Hood, Black | Blackstone® 1883 Counter Height Side Shelves, Powder Coated Steel, 2 Burner Propane Griddle",
+      "link": "https://www.amazon.com/Blackstone-1883-Griddle-Station-Black/dp/B08BWWKKKL",
+      "image": "https://m.media-amazon.com/images/I/61qoRnljFzL.jpg",
+      "deal_price": {
+        "value": 299.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "299.99"
+      },
+      "list_price": {
+        "value": 399.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "399.99"
+      },
+      "discount_percent": 25.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Limited time deal",
+      "ends_at_utc": null,
+      "ends_at": null
+    },
+    {
+      "position": 30,
+      "asin": "B078WMLXXG",
+      "title": "Breville BES880BSS Barista Touch Espresso Machine, Brushed Stainless Steel | Pull barista-quality espresso shots, lattes and cappuccinos at home with semi-automatic coffee maker with built-in grinder",
+      "link": "https://www.amazon.com/Breville-BES880BSS-Barista-Espresso-Stainless/dp/B078WMLXXG",
+      "image": "https://m.media-amazon.com/images/I/71zWmCnDvBL.jpg",
+      "deal_price": {
+        "value": 799.95,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "799.95"
+      },
+      "list_price": {
+        "value": 999.95,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "999.95"
+      },
+      "discount_percent": 20.0,
+      "deal_type": "BEST_DEAL",
+      "is_lightning_deal": false,
+      "badge": "Limited time deal",
+      "ends_at_utc": null,
+      "ends_at": null
     }
   ],
   "pagination": {
@@ -758,6 +758,6 @@
     "total_pages": null,
     "total_results": null
   },
-  "scraped_utc": 1796152021.775301,
-  "scraped_at": "2026-12-01T19:07:01.775301Z"
+  "scraped_utc": 1796170066.483057,
+  "scraped_at": "2026-12-02T00:07:46.483057Z"
 }
