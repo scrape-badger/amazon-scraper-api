@@ -249,7 +249,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (31 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (28 KB)
 
 ### Get product details
 
@@ -718,25 +718,30 @@ A real response from `GET /v1/amazon/search`, trimmed to the first items of each
   "results": [
     {
       "position": 1,
-      "asin": "B09DT48V16",
-      "title": "TAGRY Bluetooth Headphones True Wireless Earbuds 60H Playback LED Power Display Earphones with Wireless Charging Case IPX5 Waterproof in-Ear Ear buds with Mic for TV Smart Phone Laptop Computer Sports",
-      "link": "https://www.amazon.com/dp/B09DT48V16",
-      "image": "https://m.media-amazon.com/images/I/61uEvVoizoL._AC_UY218_.jpg",
+      "asin": "B0H6VZSB53",
+      "title": "Active Noise Cancelling Ear Buds Wireless Earbuds 90H Playtime Bluetooth Headphones Stereo Bass Over-Ear Hooks Earphones with Power Display Case IPX7 Waterproof Headset for Workout/Running, Black",
+      "link": "https://www.amazon.com/dp/B0H6VZSB53",
+      "image": "https://m.media-amazon.com/images/I/81ppNw5A-UL._AC_UY218_.jpg",
       "price": {
-        "value": 35.99,
+        "value": 28.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$35.99"
+        "raw": "$28.99"
       },
-      "list_price": null,
+      "list_price": {
+        "value": 45.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$45.99"
+      },
       "unit_price": null,
-      "rating": 4.4,
-      "ratings_total": 90260,
+      "rating": 4.3,
+      "ratings_total": 4347,
       "is_prime": false,
       "is_sponsored": true,
-      "is_amazons_choice": false,
-      "is_best_seller": false,
-      "bought_past_month": "10K+ bought in past month",
+      "is_amazons_choice": true,
+      "is_best_seller": true,
+      "bought_past_month": "6K+ bought in past month",
       "coupon": null,
       "availability": null
     }
@@ -746,8 +751,8 @@ A real response from `GET /v1/amazon/search`, trimmed to the first items of each
     "total_pages": 20,
     "total_results": 20000
   },
-  "scraped_utc": 1796170056.320428,
-  "scraped_at": "2026-12-02T00:07:36.320428Z"
+  "scraped_utc": 1796290131.594819,
+  "scraped_at": "2026-12-03T09:28:51.594819Z"
 }
 ```
 

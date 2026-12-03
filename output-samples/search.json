@@ -4,10 +4,39 @@
   "results": [
     {
       "position": 1,
-      "asin": "B09DT48V16",
+      "asin": "B0H6VZSB53",
+      "title": "Active Noise Cancelling Ear Buds Wireless Earbuds 90H Playtime Bluetooth Headphones Stereo Bass Over-Ear Hooks Earphones with Power Display Case IPX7 Waterproof Headset for Workout/Running, Black",
+      "link": "https://www.amazon.com/dp/B0H6VZSB53",
+      "image": "https://m.media-amazon.com/images/I/81ppNw5A-UL._AC_UY218_.jpg",
+      "price": {
+        "value": 28.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$28.99"
+      },
+      "list_price": {
+        "value": 45.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$45.99"
+      },
+      "unit_price": null,
+      "rating": 4.3,
+      "ratings_total": 4347,
+      "is_prime": false,
+      "is_sponsored": true,
+      "is_amazons_choice": true,
+      "is_best_seller": true,
+      "bought_past_month": "6K+ bought in past month",
+      "coupon": null,
+      "availability": null
+    },
+    {
+      "position": 2,
+      "asin": "B09LD1T57H",
       "title": "TAGRY Bluetooth Headphones True Wireless Earbuds 60H Playback LED Power Display Earphones with Wireless Charging Case IPX5 Waterproof in-Ear Ear buds with Mic for TV Smart Phone Laptop Computer Sports",
-      "link": "https://www.amazon.com/dp/B09DT48V16",
-      "image": "https://m.media-amazon.com/images/I/61uEvVoizoL._AC_UY218_.jpg",
+      "link": "https://www.amazon.com/dp/B09LD1T57H",
+      "image": "https://m.media-amazon.com/images/I/61i8GH-LefL._AC_UY218_.jpg",
       "price": {
         "value": 35.99,
         "currency": "USD",
@@ -17,126 +46,20 @@
       "list_price": null,
       "unit_price": null,
       "rating": 4.4,
-      "ratings_total": 90260,
+      "ratings_total": 90281,
       "is_prime": false,
       "is_sponsored": true,
       "is_amazons_choice": false,
       "is_best_seller": false,
-      "bought_past_month": "10K+ bought in past month",
-      "coupon": null,
-      "availability": null
-    },
-    {
-      "position": 2,
-      "asin": "B0HN1NF3RF",
-      "title": "Active Noise Cancelling Ear Buds Wireless Earbuds HiFi Sound 60H Playtime",
-      "link": "https://www.amazon.com/dp/B0HN1NF3RF",
-      "image": "https://m.media-amazon.com/images/I/615AkGg9cHL._AC_UY218_.jpg",
-      "price": {
-        "value": 36.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$36.99"
-      },
-      "list_price": {
-        "value": 159.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$159.99"
-      },
-      "unit_price": null,
-      "rating": 4.6,
-      "ratings_total": 609,
-      "is_prime": false,
-      "is_sponsored": true,
-      "is_amazons_choice": false,
-      "is_best_seller": false,
-      "bought_past_month": null,
+      "bought_past_month": "5K+ bought in past month",
       "coupon": null,
       "availability": null
     },
     {
       "position": 3,
-      "asin": "B0HJBQVNXQ",
-      "title": "Wireless Earbuds, 2026 Bluetooth 5.4 Headphones Bass Stereo Ear Buds with Noise Cancelling Mic, LED Display in Ear Earphones 50H Playtime Ear Buds, IP7 Waterproof for Laptop Pad Phones Deep Black",
-      "link": "https://www.amazon.com/Bluetooth-Headphones-Cancelling-Earphones-Waterproof/dp/B0HJBQVNXQ/ref=sr_1_3?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-3",
-      "image": "https://m.media-amazon.com/images/I/61aQDkHPJ2L._AC_UY218_.jpg",
-      "price": null,
-      "list_price": null,
-      "unit_price": null,
-      "rating": 4.5,
-      "ratings_total": 806,
-      "is_prime": false,
-      "is_sponsored": false,
-      "is_amazons_choice": false,
-      "is_best_seller": false,
-      "bought_past_month": null,
-      "coupon": null,
-      "availability": null
-    },
-    {
-      "position": 4,
-      "asin": "B0HMHJ4YMX",
-      "title": "Wireless Earbuds Bluetooth Headphones, 54H Playtime Stereo Over Ear Buds with ENC Noise Cancelling, LED Power Display, IPX7 Waterproof Sport Earphones with Earhooks for Running/Workouts (Black)",
-      "link": "https://www.amazon.com/Bluetooth-Headphones-Cancelling-Waterproof-Earphones/dp/B0HMHJ4YMX/ref=sr_1_4?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-4",
-      "image": "https://m.media-amazon.com/images/I/714q0+lMZuL._AC_UY218_.jpg",
-      "price": {
-        "value": 22.98,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$22.98"
-      },
-      "list_price": {
-        "value": 259.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$259.99"
-      },
-      "unit_price": null,
-      "rating": 4.6,
-      "ratings_total": 99,
-      "is_prime": false,
-      "is_sponsored": false,
-      "is_amazons_choice": true,
-      "is_best_seller": true,
-      "bought_past_month": null,
-      "coupon": null,
-      "availability": null
-    },
-    {
-      "position": 5,
-      "asin": "B0CDRZ9X6B",
-      "title": "yobola Wireless Earbuds Super Lightweight Bluetooth Headphones Deep Bass",
-      "link": "https://www.amazon.com/yobola-Wireless-Headphones-Microphone-Waterproof/dp/B0CDRZ9X6B/ref=sr_1_5?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-5",
-      "image": "https://m.media-amazon.com/images/I/51m9FoHWpcL._AC_UY218_.jpg",
-      "price": {
-        "value": 17.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$17.99"
-      },
-      "list_price": {
-        "value": 19.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$19.99"
-      },
-      "unit_price": null,
-      "rating": 4.3,
-      "ratings_total": 2670,
-      "is_prime": false,
-      "is_sponsored": false,
-      "is_amazons_choice": false,
-      "is_best_seller": false,
-      "bought_past_month": null,
-      "coupon": null,
-      "availability": null
-    },
-    {
-      "position": 6,
       "asin": "B0BQPNMXQV",
       "title": "JBL Vibe Beam - True Wireless Earbuds - Black",
-      "link": "https://www.amazon.com/JBL-Vibe-Beam-Wireless-Headphones/dp/B0BQPNMXQV/ref=sr_1_6?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-6",
+      "link": "https://www.amazon.com/JBL-Vibe-Beam-Wireless-Headphones/dp/B0BQPNMXQV/ref=sr_1_3?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-3",
       "image": "https://m.media-amazon.com/images/I/41+1Csr1pSL._AC_UY218_.jpg",
       "price": {
         "value": 29.95,
@@ -152,7 +75,84 @@
       },
       "unit_price": null,
       "rating": 4.2,
-      "ratings_total": 41996,
+      "ratings_total": 42022,
+      "is_prime": false,
+      "is_sponsored": false,
+      "is_amazons_choice": true,
+      "is_best_seller": true,
+      "bought_past_month": null,
+      "coupon": null,
+      "availability": null
+    },
+    {
+      "position": 4,
+      "asin": "B0HPKHYNHK",
+      "title": "Wireless Earbuds, Bluetooth 6.0 Headphones HiFi Stereo 50H Playback LED Digital Display Ear Buds with ENC Noise Canceling Headset, IPX7 Waterproof Earphones for Gym/Running/Work（Black）",
+      "link": "https://www.amazon.com/Fhumsh-Bluetooth-Headphones-Waterproof-Work%EF%BC%88Black%EF%BC%89/dp/B0HPKHYNHK/ref=sr_1_4?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-4",
+      "image": "https://m.media-amazon.com/images/I/61cUTDCSe0L._AC_UY218_.jpg",
+      "price": {
+        "value": 19.98,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$19.98"
+      },
+      "list_price": {
+        "value": 249.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$249.99"
+      },
+      "unit_price": null,
+      "rating": 5.0,
+      "ratings_total": 146,
+      "is_prime": false,
+      "is_sponsored": false,
+      "is_amazons_choice": false,
+      "is_best_seller": false,
+      "bought_past_month": null,
+      "coupon": null,
+      "availability": null
+    },
+    {
+      "position": 5,
+      "asin": "B0FQFB8FMG",
+      "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
+      "link": "https://www.amazon.com/Apple-Cancellation-Translation-Headphones-High-Fidelity/dp/B0FQFB8FMG/ref=sr_1_5?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-5",
+      "image": "https://m.media-amazon.com/images/I/61solmQSSlL._AC_UY218_.jpg",
+      "price": {
+        "value": 199.0,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$199.00"
+      },
+      "list_price": {
+        "value": 249.0,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$249.00"
+      },
+      "unit_price": null,
+      "rating": 4.4,
+      "ratings_total": 18668,
+      "is_prime": false,
+      "is_sponsored": false,
+      "is_amazons_choice": false,
+      "is_best_seller": false,
+      "bought_past_month": null,
+      "coupon": null,
+      "availability": null
+    },
+    {
+      "position": 6,
+      "asin": "B0HJBQVNXQ",
+      "title": "Wireless Earbuds, 2026 Bluetooth 5.4 Headphones Bass Stereo Ear Buds with Noise Cancelling Mic, LED Display in Ear Earphones 50H Playtime Ear Buds, IP7 Waterproof for Laptop Pad Phones Deep Black",
+      "link": "https://www.amazon.com/Bluetooth-Headphones-Cancelling-Earphones-Waterproof/dp/B0HJBQVNXQ/ref=sr_1_6?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-6",
+      "image": "https://m.media-amazon.com/images/I/61aQDkHPJ2L._AC_UY218_.jpg",
+      "price": null,
+      "list_price": null,
+      "unit_price": null,
+      "rating": 4.5,
+      "ratings_total": 818,
       "is_prime": false,
       "is_sponsored": false,
       "is_amazons_choice": false,
@@ -163,20 +163,25 @@
     },
     {
       "position": 7,
-      "asin": "B0HR5Z5GPV",
-      "title": "HAOYUYAN Wireless Earbuds, Sports Bluetooth Headphones, 80Hrs Playtime Ear Buds with LED Power Display, Noise Canceling Headset, IPX7 Waterproof Earphones for Workout/Running（Rose Gold）",
-      "link": "https://www.amazon.com/dp/B0HR5Z5GPV",
-      "image": "https://m.media-amazon.com/images/I/61DzAvRWJlL._AC_UY218_.jpg",
+      "asin": "B0FH9LQH9W",
+      "title": "Wireless Earbuds, Bluetooth 5.4 Headphones HiFi Stereo, Bluetooth Earbuds",
+      "link": "https://www.amazon.com/dp/B0FH9LQH9W",
+      "image": "https://m.media-amazon.com/images/I/71tuY4g-PWL._AC_UY218_.jpg",
       "price": {
-        "value": 299.99,
+        "value": 23.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$299.99"
+        "raw": "$23.99"
       },
-      "list_price": null,
+      "list_price": {
+        "value": 32.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$32.99"
+      },
       "unit_price": null,
-      "rating": 4.9,
-      "ratings_total": 64,
+      "rating": 4.3,
+      "ratings_total": 5641,
       "is_prime": false,
       "is_sponsored": true,
       "is_amazons_choice": false,
@@ -187,30 +192,30 @@
     },
     {
       "position": 8,
-      "asin": "B0HJ82RLNG",
-      "title": "Wireless Earbuds, Bluetooth 5.4 Headphones HiFi Stereo/Crystal Clear, Black",
-      "link": "https://www.amazon.com/Bluetooth-Headphones-Cancelling-Waterproof-Earphones/dp/B0HJ82RLNG/ref=sr_1_8?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-8",
-      "image": "https://m.media-amazon.com/images/I/71DYREKOfPL._AC_UY218_.jpg",
+      "asin": "B0H2LT3L5F",
+      "title": "xinwld Adaptive Hybrid Active Noise Canceling 2026 Wireless Earbuds, 6 Mics ENC Clear Call Ear Buds, Hi-Res Audio Deep Bass Bluetooth 5.4 Headphones, 40H, LED, for Sports Running Gym Workout, Black",
+      "link": "https://www.amazon.com/xinwld-Adaptive-Canceling-Bluetooth-Headphones/dp/B0H2LT3L5F/ref=sr_1_8?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-8",
+      "image": "https://m.media-amazon.com/images/I/717KVZ+HZOL._AC_UY218_.jpg",
       "price": {
-        "value": 18.99,
+        "value": 9.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$18.99"
+        "raw": "$9.99"
       },
       "list_price": {
-        "value": 259.99,
+        "value": 29.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$259.99"
+        "raw": "$29.99"
       },
       "unit_price": null,
       "rating": 4.4,
-      "ratings_total": 478,
+      "ratings_total": 4960,
       "is_prime": false,
       "is_sponsored": false,
       "is_amazons_choice": false,
       "is_best_seller": false,
-      "bought_past_month": null,
+      "bought_past_month": "1K+ bought in past month",
       "coupon": null,
       "availability": null
     },
@@ -218,7 +223,7 @@
       "position": 9,
       "asin": "B0C1QNRGHC",
       "title": "JBL Tune Flex - True Wireless Noise Cancelling Earbuds (Black), Small",
-      "link": "https://www.amazon.com/JBL-Tune-Flex-Wireless-Cancelling/dp/B0C1QNRGHC/ref=sr_1_9?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-9",
+      "link": "https://www.amazon.com/JBL-Tune-Flex-Wireless-Cancelling/dp/B0C1QNRGHC/ref=sr_1_9?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-9",
       "image": "https://m.media-amazon.com/images/I/61joErBxERL._AC_UY218_.jpg",
       "price": {
         "value": 39.95,
@@ -234,7 +239,7 @@
       },
       "unit_price": null,
       "rating": 4.1,
-      "ratings_total": 15006,
+      "ratings_total": 15019,
       "is_prime": false,
       "is_sponsored": false,
       "is_amazons_choice": true,
@@ -245,20 +250,25 @@
     },
     {
       "position": 10,
-      "asin": "B0GWJV2XL2",
-      "title": "Wireless Earbuds, Bluetooth 5.4 Headphones 48H Playtime Ear Buds, Bluetooth Earbuds Stereo with LED Display, Clear Call, IPX7 Waterproof in Ear Earphones with ENC Mic for Phones/Sports/Laptop, Rose",
-      "link": "https://www.amazon.com/Wireless-Bluetooth-Headphones-Waterproof-Earphones/dp/B0GWJV2XL2/ref=sr_1_10?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-10",
-      "image": "https://m.media-amazon.com/images/I/61+Z+WR2cvL._AC_UY218_.jpg",
+      "asin": "B0D9BC74WH",
+      "title": "MOZOTER Mini Wireless Earbuds Bluetooth 5.3 in Ear Headphones Headsets",
+      "link": "https://www.amazon.com/MOZOTER-S8-Light-Weight-Headphones-Sport-Pink/dp/B0D9BC74WH/ref=sr_1_10?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-10",
+      "image": "https://m.media-amazon.com/images/I/61ew91jFpJL._AC_UY218_.jpg",
       "price": {
-        "value": 13.99,
+        "value": 9.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$13.99"
+        "raw": "$9.99"
       },
-      "list_price": null,
+      "list_price": {
+        "value": 5.0,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$5.00"
+      },
       "unit_price": null,
       "rating": 4.3,
-      "ratings_total": 1410,
+      "ratings_total": 5588,
       "is_prime": false,
       "is_sponsored": false,
       "is_amazons_choice": false,
@@ -269,125 +279,9 @@
     },
     {
       "position": 11,
-      "asin": "B0C1QWWZR4",
-      "title": "JBL Tune Buds - Noise Cancelling Earbuds - Black",
-      "link": "https://www.amazon.com/JBL-Tune-Buds-Wireless-Cancelling/dp/B0C1QWWZR4/ref=sr_1_11?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-11",
-      "image": "https://m.media-amazon.com/images/I/51EZig0rEAL._AC_UY218_.jpg",
-      "price": {
-        "value": 44.95,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$44.95"
-      },
-      "list_price": {
-        "value": 99.95,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$99.95"
-      },
-      "unit_price": null,
-      "rating": 4.1,
-      "ratings_total": 11076,
-      "is_prime": false,
-      "is_sponsored": false,
-      "is_amazons_choice": true,
-      "is_best_seller": true,
-      "bought_past_month": null,
-      "coupon": null,
-      "availability": null
-    },
-    {
-      "position": 12,
-      "asin": "B0HPKMSTLJ",
-      "title": "Wireless Earbuds, Bluetooth 6.0 Headphones HiFi Stereo 50H Playback LED Digital Display Ear Buds with ENC Noise Canceling Headset, IPX7 Waterproof Earphones for Gym/Running/Work（Rose Gold）",
-      "link": "https://www.amazon.com/dp/B0HPKMSTLJ",
-      "image": "https://m.media-amazon.com/images/I/6105J8mxL-L._AC_UY218_.jpg",
-      "price": {
-        "value": 19.98,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$19.98"
-      },
-      "list_price": {
-        "value": 249.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$249.99"
-      },
-      "unit_price": null,
-      "rating": 5.0,
-      "ratings_total": 106,
-      "is_prime": false,
-      "is_sponsored": true,
-      "is_amazons_choice": false,
-      "is_best_seller": false,
-      "bought_past_month": null,
-      "coupon": null,
-      "availability": null
-    },
-    {
-      "position": 13,
-      "asin": "B0C1QQYP53",
-      "title": "JBL Tune Flex - True Wireless Noise Cancelling Earbuds (Blue), Small",
-      "link": "https://www.amazon.com/JBL-Tune-Flex-Wireless-Cancelling/dp/B0C1QQYP53/ref=sr_1_13?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-13",
-      "image": "https://m.media-amazon.com/images/I/61PPlQVg8xL._AC_UY218_.jpg",
-      "price": {
-        "value": 44.95,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$44.95"
-      },
-      "list_price": {
-        "value": 22.48,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$22.48"
-      },
-      "unit_price": null,
-      "rating": 4.1,
-      "ratings_total": 15006,
-      "is_prime": false,
-      "is_sponsored": false,
-      "is_amazons_choice": true,
-      "is_best_seller": true,
-      "bought_past_month": null,
-      "coupon": null,
-      "availability": null
-    },
-    {
-      "position": 14,
-      "asin": "B0DT2LTRL7",
-      "title": "Beats Powerbeats Pro 2 Earbuds, HR Monitor, 45H Battery - Electric Orange",
-      "link": "https://www.amazon.com/Beats-Powerbeats-Wireless-Bluetooth-Earbuds/dp/B0DT2LTRL7/ref=sr_1_14?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-14",
-      "image": "https://m.media-amazon.com/images/I/51pgNpeKRfL._AC_UY218_.jpg",
-      "price": {
-        "value": 179.95,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$179.95"
-      },
-      "list_price": {
-        "value": 249.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$249.99"
-      },
-      "unit_price": null,
-      "rating": 4.1,
-      "ratings_total": 6175,
-      "is_prime": false,
-      "is_sponsored": false,
-      "is_amazons_choice": true,
-      "is_best_seller": true,
-      "bought_past_month": null,
-      "coupon": null,
-      "availability": null
-    },
-    {
-      "position": 15,
       "asin": "B0HJB76H2V",
       "title": "Apple AirPods 5 with Active Noise Cancellation and Wireless Charging Case",
-      "link": "https://www.amazon.com/Apple-Cancellation-Wireless-Personalized-Translation/dp/B0HJB76H2V/ref=sr_1_15?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-15",
+      "link": "https://www.amazon.com/Apple-Cancellation-Wireless-Personalized-Translation/dp/B0HJB76H2V/ref=sr_1_11?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-11",
       "image": "https://m.media-amazon.com/images/I/61UysjAXuXL._AC_UY218_.jpg",
       "price": {
         "value": 149.0,
@@ -398,7 +292,123 @@
       "list_price": null,
       "unit_price": null,
       "rating": 4.5,
-      "ratings_total": 766,
+      "ratings_total": 795,
+      "is_prime": false,
+      "is_sponsored": false,
+      "is_amazons_choice": false,
+      "is_best_seller": false,
+      "bought_past_month": null,
+      "coupon": null,
+      "availability": null
+    },
+    {
+      "position": 12,
+      "asin": "B0HPYGH5GR",
+      "title": "Ultra Thin Sleep Wireless Earbuds Bluetooth 6.1 on-Ear Headphones(Black)",
+      "link": "https://www.amazon.com/dp/B0HPYGH5GR",
+      "image": "https://m.media-amazon.com/images/I/610ZnJGqkAL._AC_UY218_.jpg",
+      "price": {
+        "value": 15.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$15.99"
+      },
+      "list_price": {
+        "value": 19.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$19.99"
+      },
+      "unit_price": null,
+      "rating": null,
+      "ratings_total": 1,
+      "is_prime": false,
+      "is_sponsored": true,
+      "is_amazons_choice": false,
+      "is_best_seller": false,
+      "bought_past_month": null,
+      "coupon": null,
+      "availability": null
+    },
+    {
+      "position": 13,
+      "asin": "B09FT58QQP",
+      "title": "TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones",
+      "link": "https://www.amazon.com/TOZO-Wireless-Earbuds-Bluetooth-Headphones/dp/B09FT58QQP/ref=sr_1_13?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-13",
+      "image": "https://m.media-amazon.com/images/I/81+4jNKVFgL._AC_UY218_.jpg",
+      "price": {
+        "value": 13.95,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$13.95"
+      },
+      "list_price": {
+        "value": 19.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$19.99"
+      },
+      "unit_price": null,
+      "rating": 4.3,
+      "ratings_total": 119721,
+      "is_prime": false,
+      "is_sponsored": false,
+      "is_amazons_choice": true,
+      "is_best_seller": true,
+      "bought_past_month": null,
+      "coupon": null,
+      "availability": null
+    },
+    {
+      "position": 14,
+      "asin": "B0HP97T616",
+      "title": "Wireless Earbuds, Smart Touchscreen Ear Buds, ANC Headphones, Bluetooth 5.4",
+      "link": "https://www.amazon.com/Wireless-Touchscreen-Headphones-Bluetooth-Playtime/dp/B0HP97T616/ref=sr_1_14?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-14",
+      "image": "https://m.media-amazon.com/images/I/61CjlGiCQxL._AC_UY218_.jpg",
+      "price": {
+        "value": 19.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$19.99"
+      },
+      "list_price": {
+        "value": 65.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$65.99"
+      },
+      "unit_price": null,
+      "rating": 4.9,
+      "ratings_total": 25,
+      "is_prime": false,
+      "is_sponsored": false,
+      "is_amazons_choice": false,
+      "is_best_seller": false,
+      "bought_past_month": null,
+      "coupon": null,
+      "availability": null
+    },
+    {
+      "position": 15,
+      "asin": "B0BTYCRJSS",
+      "title": "soundcore by Anker P20i True Wireless Earbuds, with Big Bass, 30H Playtime",
+      "link": "https://www.amazon.com/Soundcore-Wireless-Bluetooth-Water-Resistant-Customization/dp/B0BTYCRJSS/ref=sr_1_15?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-15",
+      "image": "https://m.media-amazon.com/images/I/51+qzpA7y+L._AC_UY218_.jpg",
+      "price": {
+        "value": 22.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$22.99"
+      },
+      "list_price": {
+        "value": 11.5,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$11.50"
+      },
+      "unit_price": null,
+      "rating": 4.4,
+      "ratings_total": 121105,
       "is_prime": false,
       "is_sponsored": false,
       "is_amazons_choice": false,
@@ -409,25 +419,25 @@
     },
     {
       "position": 16,
-      "asin": "B0FNWCYLZN",
-      "title": "soundcore P31i by Anker Translation Earbuds with Real-Time Adaptive ANC",
-      "link": "https://www.amazon.com/Soundcore-Real-Time-Cancelling-Translation-Bluetooth/dp/B0FNWCYLZN/ref=sr_1_16?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-16",
-      "image": "https://m.media-amazon.com/images/I/71fEWG6n4aL._AC_UY218_.jpg",
+      "asin": "B0HJ82RLNG",
+      "title": "Wireless Earbuds, Bluetooth 6.0 Headphones HiFi Stereo/Crystal Clear, Black",
+      "link": "https://www.amazon.com/Bluetooth-Headphones-Cancelling-Waterproof-Earphones/dp/B0HJ82RLNG/ref=sr_1_16?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-16",
+      "image": "https://m.media-amazon.com/images/I/71DYREKOfPL._AC_UY218_.jpg",
       "price": {
-        "value": 36.99,
+        "value": 18.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$36.99"
+        "raw": "$18.99"
       },
       "list_price": {
-        "value": 59.99,
+        "value": 259.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$59.99"
+        "raw": "$259.99"
       },
       "unit_price": null,
-      "rating": 4.4,
-      "ratings_total": 12946,
+      "rating": 4.5,
+      "ratings_total": 484,
       "is_prime": false,
       "is_sponsored": false,
       "is_amazons_choice": false,
@@ -438,67 +448,38 @@
     },
     {
       "position": 17,
-      "asin": "B0C1BTXM9W",
-      "title": "Wireless Earbuds, Bluetooth 5.4 Ear Buds LED Power Display Headphones Bass Stereo, Bluetooth Earbuds in-Ear Noise Cancelling Mic, 40H Playback Mini Case IP7 Waterproof Sports Earphones for Android iOS",
-      "link": "https://www.amazon.com/dp/B0C1BTXM9W",
-      "image": "https://m.media-amazon.com/images/I/61pd8RwYzIL._AC_UY218_.jpg",
+      "asin": "B0HKD75V21",
+      "title": "Wireless Sports Earbuds with Secure Earhooks, 48H Deep Bass/ENC Mic Ear Bud",
+      "link": "https://www.amazon.com/dp/B0HKD75V21",
+      "image": "https://m.media-amazon.com/images/I/613tyoH+smL._AC_UY218_.jpg",
       "price": {
-        "value": 19.99,
+        "value": 26.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$19.99"
+        "raw": "$26.99"
       },
       "list_price": {
-        "value": 10.0,
+        "value": 109.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$10.00"
-      },
-      "unit_price": null,
-      "rating": 4.3,
-      "ratings_total": 14822,
-      "is_prime": false,
-      "is_sponsored": true,
-      "is_amazons_choice": false,
-      "is_best_seller": false,
-      "bought_past_month": "7K+ bought in past month",
-      "coupon": null,
-      "availability": null
-    },
-    {
-      "position": 18,
-      "asin": "B0BTYCRJSS",
-      "title": "soundcore by Anker P20i True Wireless Earbuds, with Big Bass, 30H Playtime",
-      "link": "https://www.amazon.com/Soundcore-Wireless-Bluetooth-Water-Resistant-Customization/dp/B0BTYCRJSS/ref=sr_1_18?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-18",
-      "image": "https://m.media-amazon.com/images/I/51+qzpA7y+L._AC_UY218_.jpg",
-      "price": {
-        "value": 22.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$22.99"
-      },
-      "list_price": {
-        "value": 39.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$39.99"
+        "raw": "$109.99"
       },
       "unit_price": null,
       "rating": 4.4,
-      "ratings_total": 120923,
+      "ratings_total": 3531,
       "is_prime": false,
-      "is_sponsored": false,
-      "is_amazons_choice": false,
-      "is_best_seller": false,
+      "is_sponsored": true,
+      "is_amazons_choice": true,
+      "is_best_seller": true,
       "bought_past_month": null,
       "coupon": null,
       "availability": null
     },
     {
-      "position": 19,
+      "position": 18,
       "asin": "B0CRTR3PMF",
       "title": "soundcore P30i by Anker Noise Cancelling Earbuds, Hands-Free Viewing",
-      "link": "https://www.amazon.com/Soundcore-Cancelling-Powerful-Playtime-Bluetooth/dp/B0CRTR3PMF/ref=sr_1_19?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-19",
+      "link": "https://www.amazon.com/Soundcore-Cancelling-Powerful-Playtime-Bluetooth/dp/B0CRTR3PMF/ref=sr_1_18?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-18",
       "image": "https://m.media-amazon.com/images/I/51013C6va8L._AC_UY218_.jpg",
       "price": {
         "value": 26.99,
@@ -514,7 +495,36 @@
       },
       "unit_price": null,
       "rating": 4.3,
-      "ratings_total": 48713,
+      "ratings_total": 48901,
+      "is_prime": false,
+      "is_sponsored": false,
+      "is_amazons_choice": false,
+      "is_best_seller": false,
+      "bought_past_month": null,
+      "coupon": null,
+      "availability": null
+    },
+    {
+      "position": 19,
+      "asin": "B0FNWCYLZN",
+      "title": "soundcore P31i by Anker Translation Earbuds with Real-Time Adaptive ANC",
+      "link": "https://www.amazon.com/Soundcore-Real-Time-Cancelling-Translation-Bluetooth/dp/B0FNWCYLZN/ref=sr_1_19?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-19",
+      "image": "https://m.media-amazon.com/images/I/71fEWG6n4aL._AC_UY218_.jpg",
+      "price": {
+        "value": 36.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$36.99"
+      },
+      "list_price": {
+        "value": 59.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$59.99"
+      },
+      "unit_price": null,
+      "rating": 4.4,
+      "ratings_total": 13144,
       "is_prime": false,
       "is_sponsored": false,
       "is_amazons_choice": false,
@@ -525,54 +535,54 @@
     },
     {
       "position": 20,
-      "asin": "B0G1PJLWLZ",
-      "title": "Samsung Galaxy Buds 4 Pro (2026) AI True Wireless Bluetooth Earbuds, Black",
-      "link": "https://www.amazon.com/Samsung-Wireless-Bluetooth-Optimized-Translation/dp/B0G1PJLWLZ/ref=sr_1_20?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-20",
-      "image": "https://m.media-amazon.com/images/I/51QEHqsjzPL._AC_UY218_.jpg",
+      "asin": "B0CXG87GYK",
+      "title": "JLab Go Air Pop+ True Wireless Earbuds, in Ear Headphones, Bluetooth Earphones, 35H Playtime Ear Buds, Bluetooth Earbuds with Microphone, USB-C Charging Case, Dual Connect, EQ3 Sound, Violet",
+      "link": "https://www.amazon.com/JLab-Wireless-Bluetooth-Connection-Signature/dp/B0CXG87GYK/ref=sr_1_20?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-20",
+      "image": "https://m.media-amazon.com/images/I/61RVRSD+nhL._AC_UY218_.jpg",
       "price": {
-        "value": 179.99,
+        "value": 19.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$179.99"
+        "raw": "$19.99"
       },
       "list_price": {
-        "value": 249.99,
+        "value": 29.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$249.99"
+        "raw": "$29.99"
       },
       "unit_price": null,
-      "rating": 4.2,
-      "ratings_total": 3592,
+      "rating": 4.4,
+      "ratings_total": 35283,
       "is_prime": false,
       "is_sponsored": false,
       "is_amazons_choice": false,
       "is_best_seller": false,
-      "bought_past_month": null,
+      "bought_past_month": "7K+ bought in past month",
       "coupon": null,
       "availability": null
     },
     {
       "position": 21,
-      "asin": "B0DN45YMP6",
-      "title": "JBL Vibe Beam 2 - Noise Cancelling Earbuds - Black",
-      "link": "https://www.amazon.com/JBL-Vibe-Beam-Cancelling-Technology/dp/B0DN45YMP6/ref=sr_1_21?dib=eyJ2IjoiMSJ9.aCECumQ5zQub6EewwyQQujj3kglwfcOMwgt1MtHhHIozQAs29HRZI46aL8kEuS_4NMq8vlbKUcrOw_JHEvi7iZw3nDoIh63aVYXDnf3Vn01LRgeIT38eAXSYpdloYDpHchnZc2FAsfaDnOtgU04ifqrJFVbtVl5eRYaXaExlr85AKNo84Z7LKIHIB6kfd1CSqckDW_WM1Us-sFUew7lC6zhYcuBnPiTGSE5R2FZkejg.yN0ee6o9qvAWgqElGZp-qvKoUCRdycnOpSl-lpPTmGQ&dib_tag=se&keywords=wireless+earbuds&qid=1796170055&sr=8-21",
-      "image": "https://m.media-amazon.com/images/I/618f5yBk26L._AC_UY218_.jpg",
+      "asin": "B09JL41N9C",
+      "title": "Beats Fit Pro (1st Gen) - True Wireless Noise Cancelling Earbuds - Active Noise Cancelling - Sweat Resistant Earphones, Compatible with Apple & Android, Class 1 Bluetooth®- Beats Black",
+      "link": "https://www.amazon.com/Beats-Fit-Pro-Cancelling-Built/dp/B09JL41N9C/ref=sr_1_21?dib=eyJ2IjoiMSJ9.7vuN1zX8dKMQqtOroiK4LejsJIzbeM8NP71Yj5P4uJ0Lk-5KCnXnrSgBPrf7j_1fZGLRBc8eNEeyInijoagUrbCX8SBdtq93QsLSr2PCihn2lcAELNZiLOuWVV8SLTPRiL_AFLPzDloIKTM2WZuPuh0ll9-OPlbVEnKeXq4kykBXtlCHVK12Bx1LH6K99ohvrCHunG3sD1K2mqmOYFSK-HE329tL5ZnaNnTWCQSgtmQ.nlDKVyvYWxzQTOlpBzl_vnZQ2r1fmoHU1nSnHt5XNY0&dib_tag=se&keywords=wireless+earbuds&qid=1796290130&sr=8-21",
+      "image": "https://m.media-amazon.com/images/I/51FDF04OImL._AC_UY218_.jpg",
       "price": {
-        "value": 39.95,
+        "value": 129.95,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$39.95"
+        "raw": "$129.95"
       },
       "list_price": {
-        "value": 64.95,
+        "value": 199.95,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$64.95"
+        "raw": "$199.95"
       },
       "unit_price": null,
-      "rating": 4.1,
-      "ratings_total": 8677,
+      "rating": 4.2,
+      "ratings_total": 32635,
       "is_prime": false,
       "is_sponsored": false,
       "is_amazons_choice": false,
@@ -583,54 +593,54 @@
     },
     {
       "position": 22,
-      "asin": "B0D635YLCT",
-      "title": "kurdene Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones",
-      "link": "https://www.amazon.com/dp/B0D635YLCT",
-      "image": "https://m.media-amazon.com/images/I/715fNrGN+ML._AC_UY218_.jpg",
+      "asin": "B0D2HJDH94",
+      "title": "Wireless Bluetooth 5.4 Earbuds, LED Power Display Headphones, 6D Stereo",
+      "link": "https://www.amazon.com/dp/B0D2HJDH94",
+      "image": "https://m.media-amazon.com/images/I/619XqESa6IL._AC_UY218_.jpg",
       "price": {
-        "value": 11.69,
+        "value": 19.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$11.69"
+        "raw": "$19.99"
       },
       "list_price": {
-        "value": 12.99,
+        "value": 28.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$12.99"
+        "raw": "$28.99"
       },
       "unit_price": null,
       "rating": 4.3,
-      "ratings_total": 62106,
+      "ratings_total": 14829,
       "is_prime": false,
       "is_sponsored": true,
-      "is_amazons_choice": true,
-      "is_best_seller": true,
+      "is_amazons_choice": false,
+      "is_best_seller": false,
       "bought_past_month": null,
       "coupon": null,
       "availability": null
     },
     {
       "position": 23,
-      "asin": "B0DD41G2NZ",
-      "title": "TOZO NC9 Hybrid Active Noise Cancelling Wireless Earbuds, 60H, LED Display",
-      "link": "https://www.amazon.com/dp/B0DD41G2NZ",
-      "image": "https://m.media-amazon.com/images/I/81rcNF3pG7L._AC_UL320_.jpg",
+      "asin": "B0HN1NF3RF",
+      "title": "Active Noise Cancelling Ear Buds Wireless Earbuds HiFi Sound 60H Playtime",
+      "link": "https://www.amazon.com/dp/B0HN1NF3RF",
+      "image": "https://m.media-amazon.com/images/I/615AkGg9cHL._AC_UL320_.jpg",
       "price": {
-        "value": 27.99,
+        "value": 36.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$27.99"
+        "raw": "$36.99"
       },
       "list_price": {
-        "value": 39.99,
+        "value": 69.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$39.99"
+        "raw": "$69.99"
       },
       "unit_price": null,
-      "rating": 4.3,
-      "ratings_total": 51086,
+      "rating": 4.6,
+      "ratings_total": 608,
       "is_prime": false,
       "is_sponsored": false,
       "is_amazons_choice": false,
@@ -641,25 +651,49 @@
     },
     {
       "position": 24,
-      "asin": "B0HMLGZQ95",
-      "title": "Sleep Invisible Wireless Noise Cancelling Earbuds for Side Sleepers",
-      "link": "https://www.amazon.com/dp/B0HMLGZQ95",
-      "image": "https://m.media-amazon.com/images/I/71pK9gfhTVL._AC_UL320_.jpg",
+      "asin": "B0D8RH4NX6",
+      "title": "PHILIPS TAT1219 True Wireless Bluetooth Earbuds - 18 Hours Play Time, Dynamic Bass, Clear Calls, IPX4 Water Resistant, Black",
+      "link": "https://www.amazon.com/dp/B0D8RH4NX6",
+      "image": "https://m.media-amazon.com/images/I/611tQS6rsSL._AC_UL320_.jpg",
       "price": {
-        "value": 22.79,
+        "value": 29.99,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$22.79"
+        "raw": "$29.99"
+      },
+      "list_price": null,
+      "unit_price": null,
+      "rating": 4.1,
+      "ratings_total": 691,
+      "is_prime": false,
+      "is_sponsored": false,
+      "is_amazons_choice": false,
+      "is_best_seller": false,
+      "bought_past_month": "500+ bought in past month",
+      "coupon": null,
+      "availability": null
+    },
+    {
+      "position": 25,
+      "asin": "B0FGYJ4GS6",
+      "title": "Samsung Galaxy Buds 3 FE (2025) True Wireless Bluetooth Earbuds, Gray",
+      "link": "https://www.amazon.com/dp/B0FGYJ4GS6",
+      "image": "https://m.media-amazon.com/images/I/61pHHCEbdsL._AC_UL320_.jpg",
+      "price": {
+        "value": 132.86,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$132.86"
       },
       "list_price": {
-        "value": 79.99,
+        "value": 66.43,
         "currency": "USD",
         "symbol": "$",
-        "raw": "$79.99"
+        "raw": "$66.43"
       },
       "unit_price": null,
-      "rating": 4.6,
-      "ratings_total": 30,
+      "rating": 4.3,
+      "ratings_total": 1346,
       "is_prime": false,
       "is_sponsored": false,
       "is_amazons_choice": false,
@@ -669,7 +703,36 @@
       "availability": null
     },
     {
-      "position": 25,
+      "position": 26,
+      "asin": "B0H74MJ1YF",
+      "title": "Wireless Earbuds, 40dB Noise Cancelling Headphones, Bluetooth 5.4 Ear buds",
+      "link": "https://www.amazon.com/dp/B0H74MJ1YF",
+      "image": "https://m.media-amazon.com/images/I/71H2j5Sz0wL._AC_UL320_.jpg",
+      "price": {
+        "value": 26.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$26.99"
+      },
+      "list_price": {
+        "value": 99.99,
+        "currency": "USD",
+        "symbol": "$",
+        "raw": "$99.99"
+      },
+      "unit_price": null,
+      "rating": 4.8,
+      "ratings_total": 22,
+      "is_prime": false,
+      "is_sponsored": false,
+      "is_amazons_choice": false,
+      "is_best_seller": false,
+      "bought_past_month": null,
+      "coupon": null,
+      "availability": null
+    },
+    {
+      "position": 27,
       "asin": "B0HS4NFVFY",
       "title": "Translation Earbuds Real Time Earbuds Wireless Bluetooth Noise Cancelling",
       "link": "https://www.amazon.com/dp/B0HS4NFVFY",
@@ -687,159 +750,14 @@
         "raw": "$129.99"
       },
       "unit_price": null,
-      "rating": 4.7,
-      "ratings_total": 27,
+      "rating": 4.5,
+      "ratings_total": 23,
       "is_prime": false,
       "is_sponsored": false,
       "is_amazons_choice": true,
       "is_best_seller": true,
       "bought_past_month": null,
       "coupon": "You pay $29.99",
-      "availability": null
-    },
-    {
-      "position": 26,
-      "asin": "B0HQ9ZMQ9Z",
-      "title": "Sleep Earbuds for Side Sleepers - 2026 Ultra Comfort Sleepbuds Noise Cancelling Ear Buds Mini Invisible Earbuds for Sleeping, Noise Blocking Headphones Ear Plugs for Snoring & Bedtime - Plating Black",
-      "link": "https://www.amazon.com/dp/B0HQ9ZMQ9Z",
-      "image": "https://m.media-amazon.com/images/I/71DIc5TsMxL._AC_UL320_.jpg",
-      "price": {
-        "value": 34.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$34.99"
-      },
-      "list_price": {
-        "value": 129.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$129.99"
-      },
-      "unit_price": null,
-      "rating": 4.6,
-      "ratings_total": 11,
-      "is_prime": false,
-      "is_sponsored": false,
-      "is_amazons_choice": true,
-      "is_best_seller": true,
-      "bought_past_month": null,
-      "coupon": "You pay $29.99",
-      "availability": null
-    },
-    {
-      "position": 27,
-      "asin": "B0HJ7XF6XS",
-      "title": "Sleep Ear300 Sleep Earbuds, Active Noise Cancellation, Black",
-      "link": "https://www.amazon.com/dp/B0HJ7XF6XS",
-      "image": "https://m.media-amazon.com/images/I/61e6U4kcGML._AC_UL320_.jpg",
-      "price": {
-        "value": 29.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$29.99"
-      },
-      "list_price": {
-        "value": 59.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$59.99"
-      },
-      "unit_price": null,
-      "rating": 5.0,
-      "ratings_total": 5,
-      "is_prime": false,
-      "is_sponsored": false,
-      "is_amazons_choice": true,
-      "is_best_seller": true,
-      "bought_past_month": null,
-      "coupon": null,
-      "availability": null
-    },
-    {
-      "position": 28,
-      "asin": "B0HGBRHZ81",
-      "title": "2026 Wireless Earbuds,Bluetooth 5.4 Headphones HiFi Stereo, 50H Playtime In Ear Buds Deep Bass with 4 ENC Noise Cancelling Mics, Fast Charging Case, IP7 Waterproof Wireless Earphones with LED Display",
-      "link": "https://www.amazon.com/dp/B0HGBRHZ81",
-      "image": "https://m.media-amazon.com/images/I/71oHcbGaSsL._AC_UL320_.jpg",
-      "price": {
-        "value": 23.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$23.99"
-      },
-      "list_price": {
-        "value": 47.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$47.99"
-      },
-      "unit_price": null,
-      "rating": 4.3,
-      "ratings_total": 5263,
-      "is_prime": false,
-      "is_sponsored": false,
-      "is_amazons_choice": false,
-      "is_best_seller": false,
-      "bought_past_month": "500+ bought in past month",
-      "coupon": null,
-      "availability": null
-    },
-    {
-      "position": 29,
-      "asin": "B0H26Y3K8W",
-      "title": "Wireless Earbuds Bluetooth Headphones, 35H Playtime, Clear Calls",
-      "link": "https://www.amazon.com/dp/B0H26Y3K8W",
-      "image": "https://m.media-amazon.com/images/I/61UXbffBp7L._AC_UL320_.jpg",
-      "price": {
-        "value": 19.89,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$19.89"
-      },
-      "list_price": {
-        "value": 21.89,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$21.89"
-      },
-      "unit_price": null,
-      "rating": 4.0,
-      "ratings_total": 43,
-      "is_prime": false,
-      "is_sponsored": false,
-      "is_amazons_choice": false,
-      "is_best_seller": false,
-      "bought_past_month": null,
-      "coupon": null,
-      "availability": null
-    },
-    {
-      "position": 30,
-      "asin": "B0HPBQD2LN",
-      "title": "Sleep Earbuds for Side Sleepers, Small Invisible Ear Plugs for Sleeping",
-      "link": "https://www.amazon.com/dp/B0HPBQD2LN",
-      "image": "https://m.media-amazon.com/images/I/614H1sh4h9L._AC_UL320_.jpg",
-      "price": {
-        "value": 39.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$39.99"
-      },
-      "list_price": {
-        "value": 169.99,
-        "currency": "USD",
-        "symbol": "$",
-        "raw": "$169.99"
-      },
-      "unit_price": null,
-      "rating": 4.3,
-      "ratings_total": 27,
-      "is_prime": false,
-      "is_sponsored": false,
-      "is_amazons_choice": false,
-      "is_best_seller": false,
-      "bought_past_month": null,
-      "coupon": null,
       "availability": null
     }
   ],
@@ -848,6 +766,6 @@
     "total_pages": 20,
     "total_results": 20000
   },
-  "scraped_utc": 1796170056.320428,
-  "scraped_at": "2026-12-02T00:07:36.320428Z"
+  "scraped_utc": 1796290131.594819,
+  "scraped_at": "2026-12-03T09:28:51.594819Z"
 }
