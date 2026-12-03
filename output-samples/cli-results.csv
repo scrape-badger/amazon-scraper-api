@@ -1,0 +1,33 @@
+page,position,asin,title,price,currency,list_price,rating,ratings_total,is_prime,is_sponsored,is_best_seller,is_amazons_choice,bought_past_month,link
+1,1,B0HJBQVNXQ,"Wireless Earbuds, 2026 Bluetooth 5.4 Headphones Bass Stereo Ear Buds with Noise Cancelling Mic, LED Display in Ear Earphones 50H Playtime Ear Buds, IP7 Waterproof for Laptop Pad Phones Deep Black",,,,4.5,818,False,False,False,False,,https://www.amazon.com/dp/B0HJBQVNXQ
+1,2,B0BQPNMXQV,JBL Vibe Beam - True Wireless Earbuds - Black,29.95,USD,49.95,4.2,42022,False,False,True,True,,https://www.amazon.com/dp/B0BQPNMXQV
+1,3,B0HPKHYNHK,"Wireless Earbuds, Bluetooth 6.0 Headphones HiFi Stereo 50H Playback LED Digital Display Ear Buds with ENC Noise Canceling Headset, IPX7 Waterproof Earphones for Gym/Running/Work（Black）",19.98,USD,249.99,5.0,146,False,False,False,False,,https://www.amazon.com/dp/B0HPKHYNHK
+1,4,B0FQFB8FMG,Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation,189.0,USD,249.0,4.4,18668,False,False,False,False,,https://www.amazon.com/dp/B0FQFB8FMG
+1,5,B0C1QNRGHC,"JBL Tune Flex - True Wireless Noise Cancelling Earbuds (Black), Small",39.95,USD,19.98,4.1,15018,False,False,True,True,,https://www.amazon.com/dp/B0C1QNRGHC
+1,6,B0H2LT3L5F,"xinwld Adaptive Hybrid Active Noise Canceling 2026 Wireless Earbuds, 6 Mics ENC Clear Call Ear Buds, Hi-Res Audio Deep Bass Bluetooth 5.4 Headphones, 40H, LED, for Sports Running Gym Workout, Black",9.99,USD,29.99,4.4,4960,False,False,False,False,1K+ bought in past month,https://www.amazon.com/dp/B0H2LT3L5F
+1,7,B0D9BC74WH,MOZOTER Mini Wireless Earbuds Bluetooth 5.3 in Ear Headphones Headsets,9.99,USD,5.0,4.3,5588,False,False,False,False,,https://www.amazon.com/dp/B0D9BC74WH
+1,8,B0HJ82RLNG,"Wireless Earbuds, Bluetooth 6.0 Headphones HiFi Stereo/Crystal Clear, Black",18.99,USD,259.99,4.5,484,False,False,False,False,,https://www.amazon.com/dp/B0HJ82RLNG
+1,9,B0HP97T616,"Wireless Earbuds, Smart Touchscreen Ear Buds, ANC Headphones, Bluetooth 5.4",19.99,USD,65.99,4.9,25,False,False,False,False,,https://www.amazon.com/dp/B0HP97T616
+1,10,B09FT58QQP,TOZO A1 Wireless Earbuds Bluetooth 5.3 Light Weight in Ear Headphones,13.95,USD,19.99,4.3,119720,False,False,True,True,,https://www.amazon.com/dp/B09FT58QQP
+1,11,B0HJB76H2V,Apple AirPods 5 with Active Noise Cancellation and Wireless Charging Case,149.0,USD,,4.5,796,False,False,False,False,,https://www.amazon.com/dp/B0HJB76H2V
+1,12,B0BTYCRJSS,"soundcore by Anker P20i True Wireless Earbuds, with Big Bass, 30H Playtime",22.99,USD,11.5,4.4,121106,False,False,False,False,,https://www.amazon.com/dp/B0BTYCRJSS
+1,13,B0CRTR3PMF,"soundcore P30i by Anker Noise Cancelling Earbuds, Hands-Free Viewing",26.99,USD,49.99,4.3,48900,False,False,False,False,,https://www.amazon.com/dp/B0CRTR3PMF
+1,14,B0HMRLDVQR,"HAOYUYAN Wireless Earbuds, Sports Bluetooth Headphones, 80Hrs Playtime Ear Buds with LED Power Display, Noise Canceling Headset, IPX7 Waterproof Earphones for Workout/Running（Blue）",23.98,USD,299.99,4.9,62,False,False,True,True,,https://www.amazon.com/dp/B0HMRLDVQR
+1,15,B0C1QQYP53,"JBL Tune Flex - True Wireless Noise Cancelling Earbuds (Blue), Small",44.95,USD,22.48,4.1,15018,False,False,True,True,,https://www.amazon.com/dp/B0C1QQYP53
+1,16,B0DN45YMP6,JBL Vibe Beam 2 - Noise Cancelling Earbuds - Black,,,,4.1,8707,False,False,False,False,,https://www.amazon.com/dp/B0DN45YMP6
+2,1,B0HMQLM3H2,"Wireless Earbuds, Sports Bluetooth Headphones, Running Headphones",18.99,USD,20.98,4.4,324,False,False,False,False,,https://www.amazon.com/dp/B0HMQLM3H2
+2,2,B0HCXPZ3PY,"Wireless Earbuds, Bluetooth 5.4 Headphones Bass Stereo Ear Buds with Noise Cancelling Mic, LED Display in Ear Earphones 50H Playtime Ear Buds, IP7 Waterproof for Laptop Pad Phones Workout Black",,,,4.5,457,False,False,False,False,1K+ bought in past month,https://www.amazon.com/dp/B0HCXPZ3PY
+2,3,B0HDB173YV,"Wireless earbuds, Bluetooth 5.3 Ear buds Earphones with LED Digital Display",18.97,USD,19.97,4.5,1363,False,False,False,False,,https://www.amazon.com/dp/B0HDB173YV
+2,4,B0G1PJLWLZ,"Samsung Galaxy Buds 4 Pro (2026) AI True Wireless Bluetooth Earbuds, Black",211.74,USD,249.99,4.4,2871,False,False,False,False,,https://www.amazon.com/dp/B0G1PJLWLZ
+2,5,B0BQPGJ9LQ,JBL Vibe Beam - True Wireless Earbuds - White,29.95,USD,14.98,4.2,42022,False,False,False,False,,https://www.amazon.com/dp/B0BQPGJ9LQ
+2,6,B0H7J9K7TZ,"TOZO QuietFit Sports ANC Wireless Earbuds, Stable Earhook Fit",39.99,USD,,4.4,189,False,False,False,False,100+ bought in past month,https://www.amazon.com/dp/B0H7J9K7TZ
+2,7,B0H6VZSB53,"Active Noise Cancelling Ear Buds Wireless Earbuds 90H Playtime Bluetooth Headphones Stereo Bass Over-Ear Hooks Earphones with Power Display Case IPX7 Waterproof Headset for Workout/Running, Black",28.99,USD,45.99,4.3,4347,False,False,True,True,6K+ bought in past month,https://www.amazon.com/dp/B0H6VZSB53
+2,8,B0DT2344N3,"Beats Powerbeats Pro 2 Earbuds, HR Monitor, 45H Battery - Jet Black",179.95,USD,249.99,4.1,6188,False,False,True,True,,https://www.amazon.com/dp/B0DT2344N3
+2,9,B0C2W1KLSS,"Beats Studio Buds+ Earbuds, 36H Battery, Noise Cancelling - Black/Gold",89.95,USD,169.95,3.9,8313,False,False,True,True,,https://www.amazon.com/dp/B0C2W1KLSS
+2,10,B0HR5QHHZH,HAOYUYAN Wireless Earbuds,299.99,USD,,5.0,3,False,False,False,False,,https://www.amazon.com/dp/B0HR5QHHZH
+2,11,B0BTYDLTM3,"soundcore by Anker P20i True Wireless Earbuds, with Big Bass, 30H Playtime",22.99,USD,11.5,4.4,121106,False,False,False,False,,https://www.amazon.com/dp/B0BTYDLTM3
+2,12,B0HDD42495,"Wireless Earbuds, Bluetooth 5.4 Headphones with 42H Ultralight Ear Buds,Bluetooth Earbuds with 4 ENC Noise Cancelling Mics, HiFi Deep Bass Dual LED Display USB-C, IPX6 Earphones for Android iOS,White",9.99,USD,19.99,5.0,16,False,False,False,False,200+ bought in past month,https://www.amazon.com/dp/B0HDD42495
+2,13,B0CRTYZG5C,"soundcore P30i by Anker Noise Cancelling Earbuds, Hands-Free Viewing",26.99,USD,49.99,4.3,48900,False,False,False,False,,https://www.amazon.com/dp/B0CRTYZG5C
+2,14,B0D3J85SX4,"Beats Solo Buds True Wireless Earbuds, 18H Battery - Matte Black",69.95,USD,79.99,4.2,7875,False,False,False,False,,https://www.amazon.com/dp/B0D3J85SX4
+2,15,B0C1QWWZR4,JBL Tune Buds - Noise Cancelling Earbuds - Black,44.95,USD,99.95,4.1,11086,False,False,True,True,,https://www.amazon.com/dp/B0C1QWWZR4
+2,16,B0HMHJ4YMX,"Wireless Earbuds Bluetooth Headphones, 54H Playtime Stereo Over Ear Buds with ENC Noise Cancelling, LED Power Display, IPX7 Waterproof Sport Earphones with Earhooks for Running/Workouts (Black)",22.98,USD,259.99,4.5,104,False,False,False,False,,https://www.amazon.com/dp/B0HMHJ4YMX

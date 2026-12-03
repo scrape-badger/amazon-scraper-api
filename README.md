@@ -21,6 +21,7 @@ An Amazon scraper collects public data from Amazon pages, such as product titles
 ## Contents
 
 - [Quick start](#quick-start)
+- [Free CLI tool: Amazon search results to CSV](#free-cli-tool-amazon-search-results-to-csv)
 - [Endpoints](#endpoints)
 - [Common parameters](#common-parameters)
 - [Examples by endpoint](#examples-by-endpoint)
@@ -110,6 +111,70 @@ console.log(JSON.stringify(await response.json(), null, 2));
 ```
 
 Every endpoint below has the same three versions in [`examples/`](examples/), and the real response it returned is in [`output-samples/`](output-samples/).
+
+## Free CLI tool: Amazon search results to CSV
+
+`scrape.py` turns an Amazon search into a spreadsheet: one row per product with the ASIN, title, price, rating, review count, Prime, sponsored and best-seller flags, and a clean product link. Use it to watch prices or size up a category without writing any code.
+
+```bash
+git clone https://github.com/scrape-badger/amazon-scraper-api.git
+cd amazon-scraper-api
+pip install -r requirements.txt
+export SCRAPEBADGER_API_KEY="your_api_key"
+python scrape.py "wireless earbuds" --pages 2 --out results.csv
+```
+
+More ways to run it:
+
+- `python scrape.py "standing desk" --domain co.uk --sort-by price_low_to_high --max-price 300`: the cheapest standing desks under £300 on amazon.co.uk
+- `python scrape.py "coffee grinder" --no-sponsored --min-price 50 --out grinders.json`: organic results only, from 50 dollars up, saved as JSON
+
+A real run, `python scrape.py "wireless earbuds" --pages 2 --no-sponsored --out cli-results.csv`, saved 32 rows ([full CSV](output-samples/cli-results.csv)). The first 5:
+
+| position | asin | title | price | rating | ratings_total |
+|---|---|---|---|---|---|
+| 1 | B0HJBQVNXQ | Wireless Earbuds, 2026 Bluetooth 5.4 Headphone… |  | 4.5 | 818 |
+| 2 | B0BQPNMXQV | JBL Vibe Beam - True Wireless Earbuds - Black | 29.95 | 4.2 | 42022 |
+| 3 | B0HPKHYNHK | Wireless Earbuds, Bluetooth 6.0 Headphones HiF… | 19.98 | 5.0 | 146 |
+| 4 | B0FQFB8FMG | Apple AirPods Pro 3 Wireless Earbuds with Acti… | 189.0 | 4.4 | 18668 |
+| 5 | B0C1QNRGHC | JBL Tune Flex - True Wireless Noise Cancelling… | 39.95 | 4.1 | 15018 |
+
+Each results page is one request. One request costs 8 credits. Failed requests are not billed, and `--out file.json` saves JSON instead of CSV.
+
+<details>
+<summary>All options (<code>python scrape.py --help</code>)</summary>
+
+```text
+usage: scrape.py [-h] [--pages PAGES] [--domain DOMAIN]
+                 [--sort-by {relevance,price_low_to_high,price_high_to_low,avg_review,newest}]
+                 [--min-price MIN_PRICE] [--max-price MAX_PRICE] [--zip ZIP] [--no-sponsored]
+                 [--out OUT]
+                 query
+
+Scrape Amazon search results to CSV or JSON.
+
+positional arguments:
+  query                 what to search for, e.g. "wireless earbuds"
+
+options:
+  -h, --help            show this help message and exit
+  --pages PAGES         results pages to fetch (default 1)
+  --domain DOMAIN       Amazon marketplace: com, co.uk, de, fr, it, es, ca, co.jp, in, com.au...
+                        (default com)
+  --sort-by {relevance,price_low_to_high,price_high_to_low,avg_review,newest}
+                        sort order (default: Amazon's relevance)
+  --min-price MIN_PRICE
+                        lowest price, in the marketplace's currency
+  --max-price MAX_PRICE
+                        highest price, in the marketplace's currency
+  --zip ZIP             delivery ZIP or postal code, for local prices and availability
+  --no-sponsored        leave out sponsored results
+  --out OUT             output file, .csv or .json (default results.csv)
+
+Example: python scrape.py "wireless earbuds" --pages 2 --out results.csv
+```
+
+</details>
 
 ## Endpoints
 
